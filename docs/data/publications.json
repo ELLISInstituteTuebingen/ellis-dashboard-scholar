@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-23T15:45:21Z",
+  "generated_at": "2026-11-30T16:37:38Z",
   "institute": "ELLIS Institute T\u00fcbingen",
-  "total_publications": 707,
+  "total_publications": 714,
   "confirmed_affiliation_count": 0,
-  "open_access_count": 402,
-  "open_access_percent": 56.9,
+  "open_access_count": 407,
+  "open_access_percent": 57.0,
   "scientist_join_dates": [
     "2023-07-01",
     "2023-09-01",
@@ -165,7 +165,7 @@
       "title": "No More, No Less: Task Alignment in Terminal Agents",
       "year": 2026,
       "venue": "NeurIPS E&D, 2026",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "doi": "https://doi.org/10.48550/arxiv.2605.12233",
       "citation_id": "QEiYbDYAAAAJ:eAUscmXIlQ8C",
       "authors": [
@@ -205,7 +205,7 @@
       "title": "Skill-inject: Measuring agent vulnerability to skill file attacks",
       "year": 2026,
       "venue": "NeurIPS E&D, 2026",
-      "cited_by_count": 126,
+      "cited_by_count": 127,
       "doi": "https://doi.org/10.48550/arxiv.2602.20156",
       "citation_id": "QEiYbDYAAAAJ:It0W0vAlS5QC",
       "authors": [
@@ -231,7 +231,7 @@
       "title": "Colosseum: Auditing collusion in cooperative multi-agent systems",
       "year": 2026,
       "venue": "NeurIPS E&D, 2026",
-      "cited_by_count": 106,
+      "cited_by_count": 120,
       "doi": "https://doi.org/10.48550/arxiv.2602.15198",
       "citation_id": "QEiYbDYAAAAJ:IHkkN1K1AlAC",
       "authors": [
@@ -550,7 +550,7 @@
       "title": "FIGS: Evaluating Multi-Turn Sycophancy Without Penalizing Empathy",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.39863, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2609.39863",
       "citation_id": "QEiYbDYAAAAJ:ehoypfNsBj8C",
       "authors": [
@@ -656,7 +656,7 @@
       "title": "Position: Safety Must Precede the Deployment of Open-Ended AI",
       "year": 2026,
       "venue": "ICML, 2026",
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "doi": "https://doi.org/10.60882/cispa.32780832",
       "citation_id": "QEiYbDYAAAAJ:q0uBw5dMOAkC",
       "authors": [
@@ -688,7 +688,7 @@
       "title": "Firewalls to Secure Dynamic LLM Agentic Networks",
       "year": 2026,
       "venue": "TMLR, 2026",
-      "cited_by_count": 65,
+      "cited_by_count": 64,
       "doi": "https://doi.org/10.48550/arxiv.2502.01822",
       "citation_id": "QEiYbDYAAAAJ:v_tt_AnqfNMC",
       "authors": [
@@ -738,7 +738,7 @@
       "title": "Measuring security without fooling ourselves: Why benchmarking agents is hard",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.22568, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "doi": "https://doi.org/10.1109/msec.2026.3713832",
       "citation_id": "QEiYbDYAAAAJ:xii_ZKWM4-0C",
       "authors": [
@@ -781,7 +781,7 @@
       "title": "Hidden in memory: Sleeper memory poisoning in LLM agents",
       "year": 2026,
       "venue": "Agents in the Wild Workshop @ ICML 2026. Spotlight, 2026",
-      "cited_by_count": 48,
+      "cited_by_count": 51,
       "doi": "https://doi.org/10.48550/arxiv.2605.15338",
       "citation_id": "QEiYbDYAAAAJ:oynPyU19kbsC",
       "authors": [
@@ -821,7 +821,7 @@
       "title": "Detecting Multi-Agent Collusion Through Multi-Agent Interpretability",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2604.01151, 2026",
-      "cited_by_count": 54,
+      "cited_by_count": 61,
       "doi": "https://doi.org/10.70777/si.v3i4.18909",
       "citation_id": "QEiYbDYAAAAJ:XtJa11BXPS4C",
       "authors": [
@@ -890,7 +890,7 @@
       "title": "Converse: Benchmarking contextual safety in agent-to-agent conversations",
       "year": 2026,
       "venue": "Findings of the Association for Computational Linguistics: EACL 2026, 3246-3268, 2026",
-      "cited_by_count": 21,
+      "cited_by_count": 23,
       "doi": "https://doi.org/10.18653/v1/2026.findings-eacl.170",
       "citation_id": "QEiYbDYAAAAJ:HKviVsUxM5wC",
       "authors": [
@@ -955,7 +955,7 @@
       "title": "Llmail-inject: A dataset from a realistic adaptive prompt injection challenge",
       "year": 2026,
       "venue": "EMNLP Findings, 2026",
-      "cited_by_count": 52,
+      "cited_by_count": 54,
       "doi": "https://doi.org/10.18653/2026.findings-emnlp.514",
       "citation_id": "QEiYbDYAAAAJ:wGzT3bKASkAC",
       "authors": [
@@ -1030,8 +1030,7 @@
         "I4401726832",
         "I8087733",
         "I153976015",
-        "I200332995",
-        "I4210125796"
+        "I200332995"
       ],
       "scientist": "Jakob Macke",
       "confirmed_ellis_affiliation": false,
@@ -1063,11 +1062,6 @@
         {
           "id": "I200332995",
           "name": "TU Dortmund University",
-          "country": "DE"
-        },
-        {
-          "id": "I4210125796",
-          "name": "University Children's Hospital T\u00fcbingen",
           "country": "DE"
         }
       ]
@@ -1507,7 +1501,7 @@
       "title": "Flexible gravitational-wave parameter estimation with transformers",
       "year": 2026,
       "venue": "Physical Review Letters 136 (25), 251401, 2026",
-      "cited_by_count": 19,
+      "cited_by_count": 20,
       "doi": "https://doi.org/10.1103/n3ld-b4wv",
       "citation_id": "FKOqtF8AAAAJ:tFyepMjQr3wC",
       "authors": [
@@ -1647,10 +1641,10 @@
     },
     {
       "id": "scholar-v-JL-hsAAAAJ:t6usbXjVLHcC",
-      "title": "LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimodal Pre-training",
+      "title": "LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2608.24845, 2026",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2608.24845",
       "citation_id": "v-JL-hsAAAAJ:t6usbXjVLHcC",
       "authors": [
@@ -1673,7 +1667,7 @@
         "Bernhard Sch\u00f6lkopf"
       ],
       "confirmed_ellis_affiliation": false,
-      "venue_category": "NeurIPS",
+      "venue_category": null,
       "is_oa": true,
       "oa_url": "https://arxiv.org/pdf/2608.24845",
       "author_count": 12,
@@ -1803,7 +1797,7 @@
       "title": "Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping",
       "year": 2026,
       "venue": "NeurIPS 2026, 2026",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2606.29983",
       "citation_id": "v-JL-hsAAAAJ:V3AGJWp-ZtQC",
       "authors": [
@@ -1862,7 +1856,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2602.24278",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v337/main/assets/joshi26a/joshi26a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -1915,7 +1909,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2602.16698",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/joshi26a/joshi26a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -1955,7 +1949,7 @@
       "title": "Low-Pass Filtering Improves Behavioral Alignment of Vision Models",
       "year": 2026,
       "venue": "ICLR 2026, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": "https://doi.org/10.48550/arxiv.2602.13859",
       "citation_id": "v-JL-hsAAAAJ:VOx2b1Wkg3QC",
       "authors": [
@@ -2062,7 +2056,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2602.02465",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zeller26a/zeller26a.pdf",
       "author_count": 9,
       "institutions": [
         {
@@ -2176,7 +2170,7 @@
       "title": "Heads of Security: Learned Attention Gates Improve Prompt Injection Robustness",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.37657, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2610.37657",
       "citation_id": "206vNCEAAAAJ:a3BOlSfXSfwC",
       "authors": [
@@ -2293,7 +2287,7 @@
       "title": "Stealing reasoning traces from proprietary LLM APIs",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2608.09867, 2026",
-      "cited_by_count": 16,
+      "cited_by_count": 20,
       "doi": "https://doi.org/10.48550/arxiv.2608.09867",
       "citation_id": "206vNCEAAAAJ:HeT0ZceujKMC",
       "authors": [
@@ -2321,7 +2315,7 @@
       "title": "Attractor States Emerge in Multi-Turn LLM Conversations",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.30571, 2026",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "doi": "https://doi.org/10.48550/arxiv.2606.30571",
       "citation_id": "206vNCEAAAAJ:4vMrXwiscB8C",
       "authors": [
@@ -2570,7 +2564,7 @@
       "title": "Capability-based scaling trends for LLM-based red-teaming",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 77219-77252, 2026",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "doi": "https://doi.org/10.48550/arxiv.2505.20162",
       "citation_id": "206vNCEAAAAJ:Ug5p-4gJ2f0C",
       "authors": [
@@ -2601,7 +2595,7 @@
       "title": "Adaptive attacks on trusted monitors subvert AI control protocols",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 51514-51565, 2026",
-      "cited_by_count": 63,
+      "cited_by_count": 66,
       "doi": "https://doi.org/10.48550/arxiv.2510.09462",
       "citation_id": "206vNCEAAAAJ:gsN89kCJA0AC",
       "authors": [
@@ -2649,7 +2643,7 @@
       "title": "Sample smart, not hard: Correctness-first decoding for better reasoning in llms",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 135059-135086, 2026",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2510.05987",
       "citation_id": "206vNCEAAAAJ:tYavs44e6CUC",
       "authors": [
@@ -2722,7 +2716,7 @@
       "title": "Strategic dishonesty can undermine ai safety evaluations of frontier llms",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 49352-49410, 2026",
-      "cited_by_count": 30,
+      "cited_by_count": 31,
       "doi": "https://doi.org/10.48550/arxiv.2509.18058",
       "citation_id": "206vNCEAAAAJ:hMsQuOkrut0C",
       "authors": [
@@ -2795,7 +2789,7 @@
       "title": "The illusion of diminishing returns: Measuring long horizon execution in llms",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 35184-35211, 2026",
-      "cited_by_count": 95,
+      "cited_by_count": 99,
       "doi": "https://doi.org/10.48550/arxiv.2509.09677",
       "citation_id": "206vNCEAAAAJ:ILKRHgRFtOwC",
       "authors": [
@@ -2899,7 +2893,7 @@
       "title": "Pitfalls in evaluating language model forecasters",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 114207-114227, 2026",
-      "cited_by_count": 46,
+      "cited_by_count": 51,
       "doi": "https://doi.org/10.48550/arxiv.2506.00723",
       "citation_id": "206vNCEAAAAJ:evX43VCCuoAC",
       "authors": [
@@ -3124,7 +3118,7 @@
       "title": "Weights & Caches: LLMs Can Program Tabular Foundation Models",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2611.20174, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2611.20174",
       "citation_id": "YUrxwrkAAAAJ:g_UdREhPGEoC",
       "authors": [
@@ -3308,10 +3302,10 @@
     },
     {
       "id": "scholar-YUrxwrkAAAAJ:v_tt_AnqfNMC",
-      "title": "Complex KDA: Understanding and Enhancing the Expressivity of Kimi Delta Attention",
+      "title": "Complex kda: Understanding and enhancing the expressivity of kimi delta attention",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.24797, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2609.24797",
       "citation_id": "YUrxwrkAAAAJ:v_tt_AnqfNMC",
       "authors": [
@@ -3374,7 +3368,7 @@
       "title": "TabPFN-3.5: technical report",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.17895, 2026",
-      "cited_by_count": 31,
+      "cited_by_count": 39,
       "doi": "https://doi.org/10.48550/arxiv.2609.17895",
       "citation_id": "YUrxwrkAAAAJ:RXiHnyRawswC",
       "authors": [
@@ -3608,7 +3602,7 @@
       "title": "Beyond IID: How general are tabular foundation models, really?",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.30410, 2026",
-      "cited_by_count": 31,
+      "cited_by_count": 34,
       "doi": "https://doi.org/10.48550/arxiv.2606.30410",
       "citation_id": "YUrxwrkAAAAJ:I858iXPj1OkC",
       "authors": [
@@ -3616,7 +3610,7 @@
         "A Tschalzev",
         "N Erickson",
         "G Blayer",
-        "D Holzm\u00c3\u00bcller",
+        "D Holzm\u00c3\u017eller",
         "A Arazi",
         "..."
       ],
@@ -3743,7 +3737,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2606.07134",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/rakotoarison26a/rakotoarison26a.pdf",
       "author_count": 7,
       "institutions": []
     },
@@ -3752,7 +3746,7 @@
       "title": "Towards Pretraining Text Encoders for TabPFN",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.04876, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": "https://doi.org/10.48550/arxiv.2606.04876",
       "citation_id": "YUrxwrkAAAAJ:aEW5N-EHWIMC",
       "authors": [
@@ -3897,7 +3891,7 @@
       "title": "Tabpfn-3: Technical report",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.13986, 2026",
-      "cited_by_count": 123,
+      "cited_by_count": 132,
       "doi": "https://doi.org/10.48550/arxiv.2605.13986",
       "citation_id": "YUrxwrkAAAAJ:xGWFX6Gbr9MC",
       "authors": [
@@ -3988,7 +3982,7 @@
       "title": "MulTaBench: Benchmarking multimodal tabular learning with text and image",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.10616, 2026",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "doi": "https://doi.org/10.48550/arxiv.2605.10616",
       "citation_id": "YUrxwrkAAAAJ:3_LpOwP6eMYC",
       "authors": [
@@ -4066,7 +4060,7 @@
       "title": "Improving llm-based global optimization with search space partitioning",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 76314-76344, 2026",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:lYAcb2jw7qUC",
       "authors": [
@@ -4162,7 +4156,7 @@
       "title": "Can LLMs Beat Classical Hyperparameter Optimization Algorithms? A Study on autoresearch",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2603.24647, 2026",
-      "cited_by_count": 16,
+      "cited_by_count": 18,
       "doi": "https://doi.org/10.48550/arxiv.2603.24647",
       "citation_id": "YUrxwrkAAAAJ:yTLRzDEmwhEC",
       "authors": [
@@ -4250,7 +4244,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2602.14972",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/reuter26a/reuter26a.pdf",
       "author_count": 9,
       "institutions": [
         {
@@ -4352,7 +4346,7 @@
       "title": "Causal data augmentation for robust fine-tuning of tabular foundation models",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2601.04110, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "doi": "https://doi.org/10.48550/arxiv.2601.04110",
       "citation_id": "YUrxwrkAAAAJ:WwIwg2wKZ0QC",
       "authors": [
@@ -4404,7 +4398,7 @@
       "title": "Tempopfn: Synthetic pre-training of linear rnns for zero-shot time series forecasting",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2510.25502, 2025",
-      "cited_by_count": 21,
+      "cited_by_count": 23,
       "doi": "https://doi.org/10.48550/arxiv.2510.25502",
       "citation_id": "YUrxwrkAAAAJ:R-LXmdHK_14C",
       "authors": [
@@ -4760,7 +4754,7 @@
       "title": "On State Reduction in Linear Attention",
       "year": 2026,
       "venue": "AdaptFM: Resource-Adaptive Foundation Model Inference (\ud835\udc0e\ud835\udc2b\ud835\udc1a\ud835\udc25 \ud83c\udfc6), 2026",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "doi": null,
       "citation_id": "9LajlSsAAAAJ:gsN89kCJA0AC",
       "authors": [
@@ -4779,7 +4773,7 @@
       "title": "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
       "year": 2026,
       "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
-      "cited_by_count": 37,
+      "cited_by_count": 40,
       "doi": null,
       "citation_id": "9LajlSsAAAAJ:i2xiXl-TujoC",
       "authors": [
@@ -4961,10 +4955,10 @@
     },
     {
       "id": "scholar-73IbXtsAAAAJ:nrtMV_XWKgEC",
-      "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+      "title": "Scaling to tens of thousands of test-time iterations with loop-native attention residuals",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.11570, 2026",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2610.11570",
       "citation_id": "73IbXtsAAAAJ:nrtMV_XWKgEC",
       "authors": [
@@ -5003,7 +4997,7 @@
       "title": "Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.01153, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2610.01153",
       "citation_id": "73IbXtsAAAAJ:t7zJ5fGR-2UC",
       "authors": [
@@ -5143,7 +5137,7 @@
       "title": "FlashLoop: Fast and memory-efficient looped transformers via lazy updates",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.29812, 2026",
-      "cited_by_count": 10,
+      "cited_by_count": 11,
       "doi": "https://doi.org/10.48550/arxiv.2609.29812",
       "citation_id": "73IbXtsAAAAJ:XD-gHx7UXLsC",
       "authors": [
@@ -5315,7 +5309,7 @@
       "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
       "year": 2026,
       "venue": "NeurIPS 2026, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 6,
       "doi": null,
       "citation_id": "73IbXtsAAAAJ:2KloaMYe4IUC",
       "authors": [
@@ -5438,7 +5432,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2605.01725",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26an/xu26an.pdf",
       "author_count": 10,
       "institutions": [
         {
@@ -5547,7 +5541,7 @@
       "title": "Why Diffusion Language Models Struggle with Truly Parallel (Non-Autoregressive) Decoding?",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2602.23225, 2026",
-      "cited_by_count": 13,
+      "cited_by_count": 15,
       "doi": "https://doi.org/10.48550/arxiv.2602.23225",
       "citation_id": "73IbXtsAAAAJ:JQOojiI6XY0C",
       "authors": [
@@ -5637,7 +5631,7 @@
       "title": "Diffusion language model knows the answer before it decodes",
       "year": 2026,
       "venue": "The Fourteenth International Conference on Learning Representations, 2026",
-      "cited_by_count": 94,
+      "cited_by_count": 98,
       "doi": null,
       "citation_id": "73IbXtsAAAAJ:7T2F9Uy0os0C",
       "authors": [
@@ -5714,7 +5708,7 @@
       "title": "FutureSim: Replaying World Events to Evaluate Adaptive Agents",
       "year": 2026,
       "venue": "NeurIPS 2026, \ud83c\udfc6 Best Paper Award at ICML 2026 AI Forecasting Workshop, 2026",
-      "cited_by_count": 11,
+      "cited_by_count": 13,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:vRqMK49ujn8C",
       "authors": [
@@ -5831,7 +5825,7 @@
       "title": "AgentTime: Can Agents Estimate and Control Their Own Runtime?",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.09944, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2610.09944",
       "citation_id": "ZNtuJYoAAAAJ:J-pR_7NvFogC",
       "authors": [
@@ -5891,7 +5885,7 @@
       "title": "Instrumental monitor evasion emerges under ordinary task pressure",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.30217, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "doi": "https://doi.org/10.48550/arxiv.2609.30217",
       "citation_id": "ZNtuJYoAAAAJ:mvPsJ3kp5DgC",
       "authors": [
@@ -6048,7 +6042,7 @@
       "title": "PostTrainBench: Can LLM Agents Automate LLM Post-Training?",
       "year": 2026,
       "venue": "ICML 2026, \ud83c\udfc6 Best Paper Award at ICLR 2026 Workshop on AI with Recursive \u2026, 2026",
-      "cited_by_count": 106,
+      "cited_by_count": 114,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:WbkHhVStYXYC",
       "authors": [
@@ -6094,7 +6088,7 @@
       "title": "HalluHard: A Hard Multi-Turn Hallucination Benchmark",
       "year": 2026,
       "venue": "ICML 2026 Workshop on Epistemic Intelligence in Machine Learning, 2026",
-      "cited_by_count": 14,
+      "cited_by_count": 16,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:dshw04ExmUIC",
       "authors": [
@@ -6115,7 +6109,7 @@
       "title": "Monitoring Decomposition Attacks in LLMs with Lightweight Sequential Monitors",
       "year": 2026,
       "venue": "ICLR 2026, 2026",
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:RGFaLdJalmkC",
       "authors": [
@@ -6138,7 +6132,7 @@
       "title": "Capability-Based Scaling Laws for LLM Red-Teaming",
       "year": 2026,
       "venue": "ICLR 2026, 2026",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:ns9cj8rnVeAC",
       "authors": [
@@ -6180,7 +6174,7 @@
       "title": "International ai safety report 2026",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2602.21012, 2026",
-      "cited_by_count": 244,
+      "cited_by_count": 255,
       "doi": "https://doi.org/10.48550/arxiv.2602.21012",
       "citation_id": "ZNtuJYoAAAAJ:XiSMed-E-HIC",
       "authors": [
@@ -6203,11 +6197,13 @@
         "I4387155932",
         "I95457486",
         "I4210100879",
+        "I4405291427",
         "I1289762815",
         "I1291431925",
         "I4210128584",
         "I4392738175",
         "I4402554189",
+        "I4405291709",
         "I1320481043"
       ],
       "scientist": [
@@ -6271,6 +6267,11 @@
           "country": "US"
         },
         {
+          "id": "I4405291427",
+          "name": "Gradient Institute",
+          "country": "AU"
+        },
+        {
           "id": "I1289762815",
           "name": "Royal Society",
           "country": "GB"
@@ -6296,6 +6297,11 @@
           "country": "CH"
         },
         {
+          "id": "I4405291709",
+          "name": "The Ethics Centre",
+          "country": "AU"
+        },
+        {
           "id": "I1320481043",
           "name": "European Union",
           "country": "BE"
@@ -6307,7 +6313,7 @@
       "title": "Constraints on ultralight bosons from merging binary and remnant black holes observed during the second and third parts of the fourth LIGO-Virgo-KAGRA observing run",
       "year": 2026,
       "venue": "Physical Review D 114 (10), 103025, 2026",
-      "cited_by_count": 3,
+      "cited_by_count": 6,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:u9iWguZQMMsC",
       "authors": [
@@ -6517,7 +6523,7 @@
       "title": "Narrowband searches for continuous gravitational waves from known pulsars in the first two parts of the fourth LIGO\u2013Virgo\u2013KAGRA observing run",
       "year": 2026,
       "venue": "The Astrophysical Journal 1005 (2), 221, 2026",
-      "cited_by_count": 12,
+      "cited_by_count": 13,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:a0OBvERweLwC",
       "authors": [
@@ -6795,7 +6801,7 @@
         "I143104139",
         "I4210108754",
         "I172980758",
-        "I886735274",
+        "I4405289189",
         "I4210109007",
         "I97188460",
         "I35961687",
@@ -8033,9 +8039,9 @@
           "country": "US"
         },
         {
-          "id": "I886735274",
-          "name": "Victoria College",
-          "country": "US"
+          "id": "I4405289189",
+          "name": "Government Victoria College, Palakkad",
+          "country": "IN"
         },
         {
           "id": "I4210109007",
@@ -8159,7 +8165,7 @@
       "title": "Constraints on gravitational waves from the 2024 Vela pulsar glitch",
       "year": 2026,
       "venue": "The Astrophysical Journal 1005 (1), 12, 2026",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:g5m5HwL7SMYC",
       "authors": [
@@ -8205,7 +8211,7 @@
       "title": "Searches for Continuous Gravitational Waves from Supernova Remnants in the first part of the LIGO-Virgo-KAGRA Fourth Observing run",
       "year": 2026,
       "venue": "The Astrophysical Journal 1004 (2), 204, 2026",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:pyW8ca7W8N0C",
       "authors": [
@@ -8228,7 +8234,7 @@
       "title": "Open data from LIGO, Virgo, and KAGRA through the first part of the fourth observing run",
       "year": 2026,
       "venue": "The Astrophysical Journal 1004 (2), 232, 2026",
-      "cited_by_count": 65,
+      "cited_by_count": 67,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:bEWYMUwI8FkC",
       "authors": [
@@ -8251,7 +8257,7 @@
       "title": "GWTC-4.0: Methods for identifying and characterizing gravitational-wave transients",
       "year": 2026,
       "venue": "The Astrophysical Journal Letters 1004 (2), L21, 2026",
-      "cited_by_count": 73,
+      "cited_by_count": 75,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:iH-uZ7U-co4C",
       "authors": [
@@ -8300,7 +8306,7 @@
       "title": "GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.27225, 2026",
-      "cited_by_count": 56,
+      "cited_by_count": 59,
       "doi": "https://doi.org/10.48550/arxiv.2605.27225",
       "citation_id": "VRBv6mEAAAAJ:KxtntwgDAa4C",
       "authors": [
@@ -8326,7 +8332,7 @@
       "title": "Open Data from LIGO, Virgo, and KAGRA through the Second Part of the Fourth Observing Run",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.27090, 2026",
-      "cited_by_count": 7,
+      "cited_by_count": 9,
       "doi": "https://doi.org/10.48550/arxiv.2605.27090",
       "citation_id": "VRBv6mEAAAAJ:P5F9QuxV20EC",
       "authors": [
@@ -8630,7 +8636,7 @@
         "I4210159647",
         "I4210108754",
         "I172980758",
-        "I886735274",
+        "I4405289189",
         "I4210127572",
         "I97188460",
         "I35961687",
@@ -9867,9 +9873,9 @@
           "country": "US"
         },
         {
-          "id": "I886735274",
-          "name": "Victoria College",
-          "country": "US"
+          "id": "I4405289189",
+          "name": "Government Victoria College, Palakkad",
+          "country": "IN"
         },
         {
           "id": "I4210127572",
@@ -9988,7 +9994,7 @@
       "title": "End-to-End Population Inference from Gravitational-Wave Strain using Transformers",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.11274, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": "https://doi.org/10.48550/arxiv.2605.11274",
       "citation_id": "VRBv6mEAAAAJ:abG-DnoFyZgC",
       "authors": [
@@ -10076,7 +10082,7 @@
       "title": "Searches for Binary Mergers with Sub-solar Mass Components in Data from the First Part of LIGO--Virgo--KAGRA's Fourth Observing Run",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.05444, 2026",
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "doi": "https://doi.org/10.48550/arxiv.2605.05444",
       "citation_id": "VRBv6mEAAAAJ:EUQCXRtRnyEC",
       "authors": [
@@ -10150,7 +10156,7 @@
       "title": "GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2603.19021, 2026",
-      "cited_by_count": 20,
+      "cited_by_count": 21,
       "doi": "https://doi.org/10.48550/arxiv.2603.19021",
       "citation_id": "VRBv6mEAAAAJ:fPk4N6BV_jEC",
       "authors": [
@@ -10175,7 +10181,7 @@
       "title": "GWTC-4.0: Tests of General Relativity. I. Overview and General Tests",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2603.19019, 2026",
-      "cited_by_count": 37,
+      "cited_by_count": 40,
       "doi": "https://doi.org/10.48550/arxiv.2603.19019",
       "citation_id": "VRBv6mEAAAAJ:u_35RYKgDlwC",
       "authors": [
@@ -10200,7 +10206,7 @@
       "title": "GWTC-4.0: Tests of general relativity. II. Parameterized tests",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2603.19020, 2026",
-      "cited_by_count": 28,
+      "cited_by_count": 31,
       "doi": "https://doi.org/10.48550/arxiv.2603.19020",
       "citation_id": "VRBv6mEAAAAJ:zA6iFVUQeVQC",
       "authors": [
@@ -10251,7 +10257,7 @@
       "title": "Black hole spectroscopy and tests of general relativity with GW250114",
       "year": 2026,
       "venue": "Physical Review Letters 136 (4), 041403, 2026",
-      "cited_by_count": 164,
+      "cited_by_count": 167,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:OU6Ihb5iCvQC",
       "authors": [
@@ -10320,6 +10326,27 @@
       "oa_url": null
     },
     {
+      "id": "scholar-sDHHglIAAAAJ:7wO8s98CvbsC",
+      "title": "A Description is Worth a Million Clicks",
+      "year": 2026,
+      "venue": "",
+      "cited_by_count": 0,
+      "doi": null,
+      "citation_id": "sDHHglIAAAAJ:7wO8s98CvbsC",
+      "authors": [
+        "AF Cruz",
+        "A Bjerre-Nielsen",
+        "J Kleinberg",
+        "R Abebe"
+      ],
+      "institution_ids": [],
+      "scientist": "Rediet Abebe",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": false,
+      "oa_url": null
+    },
+    {
       "id": "scholar-sDHHglIAAAAJ:nVrZBo8bIpAC",
       "title": "GRASP: Deterministic argument ranking in interaction graphs",
       "year": 2026,
@@ -10358,7 +10385,7 @@
       "title": "Reaching a Consensus in Predictive Loops",
       "year": 2026,
       "venue": "NeurIPS, 2026, 2026",
-      "cited_by_count": 1,
+      "cited_by_count": 3,
       "doi": null,
       "citation_id": "sDHHglIAAAAJ:P7Ujq4OLJYoC",
       "authors": [
@@ -10397,6 +10424,105 @@
       "venue_category": null,
       "is_oa": false,
       "oa_url": null
+    },
+    {
+      "id": "scholar-xkuLyHoAAAAJ:D_sINldO8mEC",
+      "title": "Eliciting the Recall Capacity of Linear Attention",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2611.32969, 2026",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.48550/arxiv.2611.32969",
+      "citation_id": "xkuLyHoAAAAJ:D_sINldO8mEC",
+      "authors": [
+        "J Lindqvist",
+        "A Orvieto"
+      ],
+      "institution_ids": [],
+      "scientist": "Antonio Orvieto",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2611.32969",
+      "author_count": 2,
+      "institutions": []
+    },
+    {
+      "id": "scholar-xkuLyHoAAAAJ:eJXPG6dFmWUC",
+      "title": "How Multi-Timescale Memory Cools Optimization: Theory and Evidence from AdEMAMix",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2611.29588, 2026",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.48550/arxiv.2611.29588",
+      "citation_id": "xkuLyHoAAAAJ:eJXPG6dFmWUC",
+      "authors": [
+        "J Graldi",
+        "A Orvieto",
+        "A Koloskova"
+      ],
+      "institution_ids": [
+        "I202697423",
+        "I4401726832",
+        "I95457486"
+      ],
+      "scientist": "Antonio Orvieto",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2611.29588",
+      "author_count": 3,
+      "institutions": [
+        {
+          "id": "I202697423",
+          "name": "University of Zurich",
+          "country": "CH"
+        },
+        {
+          "id": "I4401726832",
+          "name": "T\u00fcbingen AI Center",
+          "country": "DE"
+        },
+        {
+          "id": "I95457486",
+          "name": "University of California, Berkeley",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "id": "scholar-xkuLyHoAAAAJ:VOx2b1Wkg3QC",
+      "title": "From Learning Rates to Rotational Schedules: Finite-Horizon Theory on the Sphere",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2611.29579, 2026",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2611.29579",
+      "citation_id": "xkuLyHoAAAAJ:VOx2b1Wkg3QC",
+      "authors": [
+        "J Graldi",
+        "A Orvieto",
+        "A Koloskova"
+      ],
+      "institution_ids": [
+        "I202697423",
+        "I4401726832"
+      ],
+      "scientist": "Antonio Orvieto",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2611.29579",
+      "author_count": 3,
+      "institutions": [
+        {
+          "id": "I202697423",
+          "name": "University of Zurich",
+          "country": "CH"
+        },
+        {
+          "id": "I4401726832",
+          "name": "T\u00fcbingen AI Center",
+          "country": "DE"
+        }
+      ]
     },
     {
       "id": "scholar-xkuLyHoAAAAJ:fQNAKQ3IYiAC",
@@ -10476,7 +10602,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2610.30280",
+      "oa_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/e48b3354-e4a2-4041-972a-dfa398f1dce8/content",
       "author_count": 4,
       "institutions": [
         {
@@ -10501,7 +10627,7 @@
       "title": "Loopholing All the Way: Language Modeling with pure Self-Conditioning",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.30068, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2610.30068",
       "citation_id": "xkuLyHoAAAAJ:geHnlv5EZngC",
       "authors": [
@@ -10675,7 +10801,7 @@
       "title": "Muown Implicitly Performs Angular Step-size Decay",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.23637, 2026",
-      "cited_by_count": 5,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2606.23637",
       "citation_id": "xkuLyHoAAAAJ:WbkHhVStYXYC",
       "authors": [
@@ -10848,7 +10974,7 @@
       "title": "Scaling behavior of discrete diffusion language models",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 36638-36663, 2026",
-      "cited_by_count": 30,
+      "cited_by_count": 31,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:pyW8ca7W8N0C",
       "authors": [
@@ -11128,6 +11254,45 @@
       "oa_url": null
     },
     {
+      "id": "scholar-DZ-fHPgAAAAJ:XgeZLrDZAeYC",
+      "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2611.33193, 2026",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.48550/arxiv.2611.33193",
+      "citation_id": "DZ-fHPgAAAAJ:XgeZLrDZAeYC",
+      "authors": [
+        "C Duclaux",
+        "R Formenti",
+        "P Cobben",
+        "TJ Zhang",
+        "B Sch\u00f6lkopf",
+        "Z Jin"
+      ],
+      "institution_ids": [
+        "I35440088",
+        "I4210135521"
+      ],
+      "scientist": "Bernhard Sch\u00f6lkopf",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2611.33193",
+      "author_count": 6,
+      "institutions": [
+        {
+          "id": "I35440088",
+          "name": "ETH Zurich",
+          "country": "CH"
+        },
+        {
+          "id": "I4210135521",
+          "name": "Max Planck Institute for Intelligent Systems",
+          "country": "DE"
+        }
+      ]
+    },
+    {
       "id": "scholar-DZ-fHPgAAAAJ:GhiSEUffbWAC",
       "title": "ARENA: Active Region attENtion Aggregation for interpretable solar flare prediction",
       "year": 2026,
@@ -11177,6 +11342,30 @@
           "country": "US"
         }
       ]
+    },
+    {
+      "id": "scholar-DZ-fHPgAAAAJ:S9-huFg1lOEC",
+      "title": "The alien space of science: Sampling coherent but cognitively unavailable research directions (Version posted online October 21, 2026)",
+      "year": 2026,
+      "venue": "",
+      "cited_by_count": 0,
+      "doi": null,
+      "citation_id": "DZ-fHPgAAAAJ:S9-huFg1lOEC",
+      "authors": [
+        "AH Artiles",
+        "M Weiss",
+        "L Brinkmann",
+        "I Rahwan",
+        "B Sch\u00f6lkopf",
+        "C Pal",
+        "..."
+      ],
+      "institution_ids": [],
+      "scientist": "Bernhard Sch\u00f6lkopf",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": "NeurIPS",
+      "is_oa": false,
+      "oa_url": null
     },
     {
       "id": "scholar-DZ-fHPgAAAAJ:QeKiKoVwyz8C",
@@ -11275,10 +11464,10 @@
     },
     {
       "id": "scholar-DZ-fHPgAAAAJ:mqPhE4AsJt0C",
-      "title": "DSReg: Provably Recovering Individual World Latents without Reconstruction",
+      "title": "DSReg: Provably recovering individual world latents without reconstruction",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.09457, 2026",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2610.09457",
       "citation_id": "DZ-fHPgAAAAJ:mqPhE4AsJt0C",
       "authors": [
@@ -11377,7 +11566,7 @@
       "title": "WAMJET: A Harness for World Action Model Acceleration",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2610.03797, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2610.03797",
       "citation_id": "DZ-fHPgAAAAJ:wovgKG-fgw8C",
       "authors": [
@@ -11497,7 +11686,7 @@
       "title": "Tracing multilingual representations in llms with cross-layer transcoders",
       "year": 2026,
       "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language \u2026, 2026",
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:0L9qyEHVNWwC",
       "authors": [
@@ -11865,7 +12054,7 @@
       "title": "When Agents Lie: Premeditation, Persistence, and Exploitation in Repeated Games",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2607.05132, 2026",
-      "cited_by_count": 18,
+      "cited_by_count": 22,
       "doi": "https://doi.org/10.48550/arxiv.2607.05132",
       "citation_id": "DZ-fHPgAAAAJ:CJ98GCcPK54C",
       "authors": [
@@ -12057,7 +12246,7 @@
       "title": "Transferability for general reasoning: An automated curriculum for multi-domain RLVR",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.25178, 2026",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2606.25178",
       "citation_id": "DZ-fHPgAAAAJ:37C3itOipUAC",
       "authors": [
@@ -12120,7 +12309,7 @@
       "title": "Sensorimotor World Models: Perception for Action via Inverse Dynamics",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.20104, 2026",
-      "cited_by_count": 14,
+      "cited_by_count": 16,
       "doi": "https://doi.org/10.48550/arxiv.2606.20104",
       "citation_id": "DZ-fHPgAAAAJ:94lqp62Sop0C",
       "authors": [
@@ -12232,7 +12421,7 @@
       "title": "Slots, Transitions, Loops: Learning Composable World Models for ARC",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.12316, 2026",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "doi": "https://doi.org/10.48550/arxiv.2606.12316",
       "citation_id": "DZ-fHPgAAAAJ:eD4gBvjuy14C",
       "authors": [
@@ -12320,7 +12509,7 @@
       "title": "PEFT-Arena: Understanding Parameter-Efficient Finetuning from a Stability-Plasticity Perspective",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2605.28819, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": "https://doi.org/10.18653/2026.findings-emnlp.1930",
       "citation_id": "DZ-fHPgAAAAJ:2GvbujVKL5cC",
       "authors": [
@@ -12412,7 +12601,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2605.19073",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26fb/chen26fb.pdf",
       "author_count": 4,
       "institutions": [
         {
@@ -12724,7 +12913,7 @@
       "title": "Proper Velocity Neural Networks",
       "year": 2026,
       "venue": "International Conference on Learning Representations 2026, 122721-122760, 2026",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:pAH53Kh41cwC",
       "authors": [
@@ -12888,7 +13077,7 @@
       "title": "Rethinking Easy-to-Hard: Limits of Curriculum Learning in Post-Training for Deductive Reasoning",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2603.27226, 2026",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "doi": "https://doi.org/10.48550/arxiv.2603.27226",
       "citation_id": "DZ-fHPgAAAAJ:VwjN40uvqCUC",
       "authors": [
@@ -12953,7 +13142,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2603.22404",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/olmedo26a/olmedo26a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -13087,7 +13276,7 @@
       "title": "How robust are router-llms? analysis of the fragility of llm routing capabilities",
       "year": 2026,
       "venue": "Proceedings of the 19th Conference of the European Chapter of the \u2026, 2026",
-      "cited_by_count": 18,
+      "cited_by_count": 19,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:R_yaT-ZWpE0C",
       "authors": [
@@ -13107,7 +13296,7 @@
       "title": "Imagining and building wise machines: The centrality of AI metacognition",
       "year": 2026,
       "venue": "Trends in Cognitive Sciences, 2026",
-      "cited_by_count": 56,
+      "cited_by_count": 59,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:f0J-wGb7OGEC",
       "authors": [
@@ -13131,7 +13320,7 @@
       "title": "Hyperbolic Busemann Neural Networks",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2602.18858, 2026",
-      "cited_by_count": 6,
+      "cited_by_count": 8,
       "doi": "https://doi.org/10.48550/arxiv.2602.18858",
       "citation_id": "DZ-fHPgAAAAJ:__HUcASOQKkC",
       "authors": [
@@ -13159,6 +13348,52 @@
           "id": "I4210135521",
           "name": "Max Planck Institute for Intelligent Systems",
           "country": "DE"
+        }
+      ]
+    },
+    {
+      "id": "scholar-DZ-fHPgAAAAJ:7cHvO4jmIyUC",
+      "title": "GT-HarmBench: Benchmarking AI safety risks through the lens of game theory",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2602.12316, 2026",
+      "cited_by_count": 19,
+      "doi": "https://doi.org/10.48550/arxiv.2602.12316",
+      "citation_id": "DZ-fHPgAAAAJ:7cHvO4jmIyUC",
+      "authors": [
+        "P Cobben",
+        "XA Huang",
+        "TA Pham",
+        "I Dahlgren",
+        "B Sch\u00f6lkopf",
+        "TJ Zhang",
+        "Z Jin"
+      ],
+      "institution_ids": [
+        "I35440088",
+        "I99568074",
+        "I4210127509"
+      ],
+      "scientist": "Bernhard Sch\u00f6lkopf",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": "NeurIPS",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2602.12316",
+      "author_count": 7,
+      "institutions": [
+        {
+          "id": "I35440088",
+          "name": "ETH Zurich",
+          "country": "CH"
+        },
+        {
+          "id": "I99568074",
+          "name": "Berea College",
+          "country": "US"
+        },
+        {
+          "id": "I4210127509",
+          "name": "Vector Institute",
+          "country": "CA"
         }
       ]
     },
@@ -13232,7 +13467,7 @@
       "title": "Latent causal diffusions for single-cell perturbation modeling",
       "year": 2026,
       "venue": "ArXiv, arXiv: 2601.15341 v1, 2026",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "doi": "https://doi.org/10.1073/pnas.2602630123",
       "citation_id": "DZ-fHPgAAAAJ:H5bw_hU6nZgC",
       "authors": [
@@ -13326,6 +13561,29 @@
       "oa_url": null
     },
     {
+      "id": "scholar-DZ-fHPgAAAAJ:CSZcM7QoFmMC",
+      "title": "Position: LLM for Physics Research Requires Domain-Specialized Training and Tooling",
+      "year": 2026,
+      "venue": "Forty-third International Conference on Machine Learning Position Paper Track, 2026",
+      "cited_by_count": 0,
+      "doi": null,
+      "citation_id": "DZ-fHPgAAAAJ:CSZcM7QoFmMC",
+      "authors": [
+        "S Lu",
+        "Z Jin",
+        "TJ Zhang",
+        "P Kos",
+        "JI Cirac",
+        "B Sch\u00f6lkopf"
+      ],
+      "institution_ids": [],
+      "scientist": "Bernhard Sch\u00f6lkopf",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": "ICML",
+      "is_oa": false,
+      "oa_url": null
+    },
+    {
       "id": "scholar-DZ-fHPgAAAAJ:q5Ewq_saJAcC",
       "title": "Proving Your Way to Cooperation: Formalizing Proof-Based Open Source Game Theory in Lean",
       "year": 2026,
@@ -13398,7 +13656,7 @@
       "title": "Position: Science is Collaborative\u2014LLM for Science Should Be Too",
       "year": 2026,
       "venue": "ICLR 2026 Workshop on Foundation Models for Science: Real-World Impact and \u2026, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:2IrBy7oA4F0C",
       "authors": [
@@ -13680,7 +13938,7 @@
       "title": "BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2606.05139, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2606.05139",
       "citation_id": "usl__skAAAAJ:B3FOqHPlNUQC",
       "authors": [
@@ -13757,6 +14015,30 @@
           "country": "DE"
         }
       ]
+    },
+    {
+      "id": "scholar-usl__skAAAAJ:BrmTIyaxlBUC",
+      "title": "AUTOENCODIX: powering a hub for biological representation learning models",
+      "year": 2026,
+      "venue": "bioRxiv, 2026.11. 26.769509, 2026",
+      "cited_by_count": 0,
+      "doi": null,
+      "citation_id": "usl__skAAAAJ:BrmTIyaxlBUC",
+      "authors": [
+        "M Joas",
+        "K M\u00fcller",
+        "A Diem",
+        "L Thale-Bombien",
+        "C B\u00e4uchl",
+        "A Klein",
+        "J Ewald"
+      ],
+      "institution_ids": [],
+      "scientist": "Aaron Klein",
+      "confirmed_ellis_affiliation": false,
+      "venue_category": null,
+      "is_oa": false,
+      "oa_url": null
     },
     {
       "id": "scholar-D0WjJlsAAAAJ:35r97b3x0nAC",
@@ -13894,7 +14176,7 @@
       "title": "Guiding End-to-End Driving Models with Endpoint-Constrained Trajectory Optimization",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.31383, 2026",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": "https://doi.org/10.48550/arxiv.2609.31383",
       "citation_id": "vX5i2CcAAAAJ:70eg2SAEIzsC",
       "authors": [
@@ -13918,7 +14200,7 @@
       "title": "OPTED: On-policy fine-tuning for end-to-end driving using a render-free teacher",
       "year": 2026,
       "venue": "arXiv preprint arXiv:2609.20756, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 5,
       "doi": "https://doi.org/10.48550/arxiv.2609.20756",
       "citation_id": "vX5i2CcAAAAJ:35N4QoGY0k4C",
       "authors": [
@@ -13945,7 +14227,7 @@
       "title": "Optimization-Guided Diffusion for Interactive Scene Generation",
       "year": 2026,
       "venue": "European Conference on Computer Vision, 228-244, 2026",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": null,
       "citation_id": "vX5i2CcAAAAJ:M3NEmzRMIkIC",
       "authors": [
@@ -14008,7 +14290,7 @@
       "title": "Performative validity of recourse explanations",
       "year": 2025,
       "venue": "NeurIPS 2025, 2025",
-      "cited_by_count": 16,
+      "cited_by_count": 18,
       "doi": "https://doi.org/10.52202/085713-4652",
       "citation_id": "UqtDdZUAAAAJ:ns9cj8rnVeAC",
       "authors": [
@@ -14088,7 +14370,7 @@
       "title": "Performative prediction: Past and future",
       "year": 2025,
       "venue": "Statistical Science 40 (3), 417-436, 2025",
-      "cited_by_count": 126,
+      "cited_by_count": 130,
       "doi": "https://doi.org/10.1214/25-sts986",
       "citation_id": "UqtDdZUAAAAJ:M3NEmzRMIkIC",
       "authors": [
@@ -14117,7 +14399,7 @@
       "title": "The Hawthorne Effect in Reasoning Models: Evaluating and Steering Test Awareness",
       "year": 2025,
       "venue": "NeurIPS (Spotlight \ud83c\udfc6), 2025",
-      "cited_by_count": 72,
+      "cited_by_count": 74,
       "doi": "https://doi.org/10.52202/085713-4731",
       "citation_id": "QEiYbDYAAAAJ:_mQi-xiA4oYC",
       "authors": [
@@ -14432,7 +14714,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.16950",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25aw/li25aw.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -14465,7 +14747,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2504.13101",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/reizinger25a/reizinger25a.pdf",
       "author_count": 4,
       "institutions": [
         {
@@ -14505,7 +14787,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2502.12120",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mayilvahanan25a/mayilvahanan25a.pdf",
       "author_count": 5,
       "institutions": []
     },
@@ -14574,7 +14856,7 @@
       "title": "Vggsounder: Audio-visual evaluations for foundation models",
       "year": 2025,
       "venue": "Proceedings of the ieee/cvf international conference on computer vision \u2026, 2025",
-      "cited_by_count": 12,
+      "cited_by_count": 11,
       "doi": "https://doi.org/10.1109/iccv51701.2025.00103",
       "citation_id": "v-JL-hsAAAAJ:vRqMK49ujn8C",
       "authors": [
@@ -14613,7 +14895,7 @@
       "title": "Interaction Asymmetry: A General Principle for Learning Composable Abstractions",
       "year": 2025,
       "venue": "ICLR 2025, 2024",
-      "cited_by_count": 35,
+      "cited_by_count": 38,
       "doi": null,
       "citation_id": "v-JL-hsAAAAJ:dshw04ExmUIC",
       "authors": [
@@ -14636,7 +14918,7 @@
       "title": "Cross-Entropy Is All You Need To Invert the Data Generating Process",
       "year": 2025,
       "venue": "ICLR 2025, 2024",
-      "cited_by_count": 38,
+      "cited_by_count": 39,
       "doi": "https://doi.org/10.48550/arxiv.2410.21869",
       "citation_id": "v-JL-hsAAAAJ:nb7KW1ujOQ8C",
       "authors": [
@@ -14694,7 +14976,7 @@
       "title": "In search of forgotten domain generalization",
       "year": 2025,
       "venue": "ICLR 2025, 2024",
-      "cited_by_count": 29,
+      "cited_by_count": 30,
       "doi": "https://doi.org/10.48550/arxiv.2410.08258",
       "citation_id": "v-JL-hsAAAAJ:NhqRSupF_l8C",
       "authors": [
@@ -14780,7 +15062,7 @@
       "title": "Scaling open-ended reasoning to predict the future",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2512.25070, 2025",
-      "cited_by_count": 34,
+      "cited_by_count": 36,
       "doi": "https://doi.org/10.48550/arxiv.2512.25070",
       "citation_id": "206vNCEAAAAJ:TIZ-Mc8IlK0C",
       "authors": [
@@ -14799,7 +15081,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2512.25070",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chandak26a/chandak26a.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -14846,7 +15128,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2512.23707",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/goel26b/goel26b.pdf",
       "author_count": 11,
       "institutions": [
         {
@@ -14871,7 +15153,7 @@
       "title": "Teaching pretrained language models to think deeper with retrofitted recurrence",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2511.07384, 2025",
-      "cited_by_count": 59,
+      "cited_by_count": 66,
       "doi": "https://doi.org/10.48550/arxiv.2511.07384",
       "citation_id": "206vNCEAAAAJ:WZBGuue-350C",
       "authors": [
@@ -14935,7 +15217,7 @@
       "title": "Efficient parallel samplers for recurrent-depth models and their connection to diffusion language models",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2510.14961, 2025",
-      "cited_by_count": 13,
+      "cited_by_count": 15,
       "doi": "https://doi.org/10.48550/arxiv.2510.14961",
       "citation_id": "206vNCEAAAAJ:b1wdh0AR-JQC",
       "authors": [
@@ -14952,7 +15234,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2510.14961",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/geiping26a/geiping26a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -14977,7 +15259,7 @@
       "title": "Providing and detecting watermarking in machine generated content",
       "year": 2025,
       "venue": "US Patent App. 19/034,393, 2025",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "doi": null,
       "citation_id": "206vNCEAAAAJ:XD-gHx7UXLsC",
       "authors": [
@@ -14998,7 +15280,7 @@
       "title": "Answer matching outperforms multiple choice for language model evaluation",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2507.02856, 2025",
-      "cited_by_count": 66,
+      "cited_by_count": 65,
       "doi": "https://doi.org/10.48550/arxiv.2507.02856",
       "citation_id": "206vNCEAAAAJ:fEOibwPWpKIC",
       "authors": [
@@ -15270,7 +15552,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2502.06761",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ajroldi25a/ajroldi25a.pdf",
       "author_count": 3,
       "institutions": []
     },
@@ -15279,7 +15561,7 @@
       "title": "Scaling up test-time compute with latent reasoning: A recurrent depth approach",
       "year": 2025,
       "venue": "The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025",
-      "cited_by_count": 592,
+      "cited_by_count": 626,
       "doi": "https://doi.org/10.52202/085713-1380",
       "citation_id": "206vNCEAAAAJ:t6usbXjVLHcC",
       "authors": [
@@ -15360,7 +15642,7 @@
       "title": "Great models think alike and this undermines ai oversight",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2502.04313, 2025",
-      "cited_by_count": 117,
+      "cited_by_count": 125,
       "doi": "https://doi.org/10.48550/arxiv.2502.04313",
       "citation_id": "206vNCEAAAAJ:XiVPGOgt02cC",
       "authors": [
@@ -15377,7 +15659,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2502.04313",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/goel25b/goel25b.pdf",
       "author_count": 9,
       "institutions": []
     },
@@ -15386,7 +15668,7 @@
       "title": "Tabarena: A living benchmark for machine learning on tabular data",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 2026",
-      "cited_by_count": 308,
+      "cited_by_count": 321,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:sJPMR1oEGYQC",
       "authors": [
@@ -15413,7 +15695,7 @@
       "title": "Do-pfn: In-context learning for causal effect estimation",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 174811-174848, 2026",
-      "cited_by_count": 85,
+      "cited_by_count": 89,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:dAp6zn-oMfAC",
       "authors": [
@@ -15462,7 +15744,7 @@
       "title": "Deltaproduct: Improving state-tracking in linear rnns via householder products",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 153738-153782, 2026",
-      "cited_by_count": 91,
+      "cited_by_count": 96,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:s85pQhAUCrAC",
       "authors": [
@@ -15551,7 +15833,7 @@
       "title": "Practitioner motives to use different hyperparameter optimization methods",
       "year": 2025,
       "venue": "ACM Transactions on Computer-Human Interaction 32 (6), 1-33, 2025",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:nqdriD65xNoC",
       "authors": [
@@ -15644,7 +15926,7 @@
       "title": "Tabpfn-2.5: Advancing the state of the art in tabular foundation models",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2511.08667, 2025",
-      "cited_by_count": 192,
+      "cited_by_count": 203,
       "doi": "https://doi.org/10.48550/arxiv.2511.08667",
       "citation_id": "YUrxwrkAAAAJ:M0leSnx2MbUC",
       "authors": [
@@ -16005,7 +16287,7 @@
       "title": "Method and/or apparatus for architecture search",
       "year": 2025,
       "venue": "US Patent App. 19/057,512, 2025",
-      "cited_by_count": 1,
+      "cited_by_count": 0,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:iyewoVqAXLQC",
       "authors": [
@@ -16095,7 +16377,7 @@
       "title": "How Usable is Automated Feature Engineering for Tabular Data?",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2508.13932, 2025",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2508.13932",
       "citation_id": "YUrxwrkAAAAJ:m92CDrhVnKEC",
       "authors": [
@@ -16151,7 +16433,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2507.16533",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v293/main/assets/jha25a/jha25a.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -16200,7 +16482,7 @@
       "title": "Real-tabpfn: Improving tabular foundation models via continued pre-training with real-world data",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2507.03971, 2025",
-      "cited_by_count": 72,
+      "cited_by_count": 74,
       "doi": "https://doi.org/10.48550/arxiv.2507.03971",
       "citation_id": "YUrxwrkAAAAJ:OzeSX8-yOCQC",
       "authors": [
@@ -16255,7 +16537,7 @@
       "title": "FairPFN: A tabular foundation model for causal fairness",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2506.07049, 2025",
-      "cited_by_count": 16,
+      "cited_by_count": 17,
       "doi": "https://doi.org/10.48550/arxiv.2506.07049",
       "citation_id": "YUrxwrkAAAAJ:JWITY9-sCbMC",
       "authors": [
@@ -16273,7 +16555,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.07049",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/robertson25a/robertson25a.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -16388,7 +16670,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2505.23032",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lee25q/lee25q.pdf",
       "author_count": 8,
       "institutions": []
     },
@@ -16397,7 +16679,7 @@
       "title": "Position: The future of bayesian prediction is prior-fitted",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2505.23947, 2025",
-      "cited_by_count": 31,
+      "cited_by_count": 32,
       "doi": "https://doi.org/10.48550/arxiv.2505.23947",
       "citation_id": "YUrxwrkAAAAJ:Ic1VZgkJnDsC",
       "authors": [
@@ -16414,7 +16696,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2505.23947",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/muller25d/muller25d.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -16490,7 +16772,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2505.23032",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lee25q/lee25q.pdf",
       "author_count": 8,
       "institutions": []
     },
@@ -16499,7 +16781,7 @@
       "title": "Unlocking state-tracking in linear RNNs through negative eigenvalues",
       "year": 2025,
       "venue": "International Conference on Learning Representations 2025, 36565-36597, 2025",
-      "cited_by_count": 132,
+      "cited_by_count": 134,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:zwpXiJ37cpgC",
       "authors": [
@@ -16544,7 +16826,7 @@
       "title": "Diffusion-based neural network weights generation",
       "year": 2025,
       "venue": "International Conference on Learning Representations 2025, 99644-99675, 2025",
-      "cited_by_count": 67,
+      "cited_by_count": 68,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:PkcyUWeTMh0C",
       "authors": [
@@ -16607,7 +16889,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2504.10735",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v293/main/assets/carstensen25a/carstensen25a.pdf",
       "author_count": 4,
       "institutions": [
         {
@@ -16632,7 +16914,7 @@
       "title": "A Llama walks into the'Bar': Efficient Supervised Fine-Tuning for Legal Reasoning in the Multi-state Bar Exam",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2504.04945, 2025",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "doi": "https://doi.org/10.48550/arxiv.2504.04945",
       "citation_id": "YUrxwrkAAAAJ:_AeoHAGD03cC",
       "authors": [
@@ -16728,7 +17010,7 @@
       "title": "Transformers boost the performance of decision trees on tabular data across sample sizes",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2502.02672, 2025",
-      "cited_by_count": 12,
+      "cited_by_count": 11,
       "doi": "https://doi.org/10.48550/arxiv.2502.02672",
       "citation_id": "YUrxwrkAAAAJ:8dzOF9BpDQoC",
       "authors": [
@@ -16830,7 +17112,7 @@
       "title": "Tuning LLM judge design decisions for 1/1000 of the cost",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2501.17178, 2025",
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "doi": "https://doi.org/10.48550/arxiv.2501.17178",
       "citation_id": "YUrxwrkAAAAJ:G1UMdFYMoxkC",
       "authors": [
@@ -16843,7 +17125,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2501.17178",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/salinas25a/salinas25a.pdf",
       "author_count": 3,
       "institutions": []
     },
@@ -16852,7 +17134,7 @@
       "title": "Accurate predictions on small data with a tabular foundation model",
       "year": 2025,
       "venue": "Nature 637 (8045), 319-326, 2025",
-      "cited_by_count": 2552,
+      "cited_by_count": 2646,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:ZqE1mSdD_DYC",
       "authors": [
@@ -16876,7 +17158,7 @@
       "title": "From tables to time: Extending tabpfn-v2 to time series forecasting",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2501.02945, 2025",
-      "cited_by_count": 54,
+      "cited_by_count": 57,
       "doi": "https://doi.org/10.48550/arxiv.2501.02945",
       "citation_id": "YUrxwrkAAAAJ:EaFouW7jFu4C",
       "authors": [
@@ -16935,7 +17217,7 @@
       "title": "Decoupled weight decay regularization. arXiv. 2017 doi: 10.48550",
       "year": 2025,
       "venue": "arXiv preprint arXiv.1711.05101 1711, 2025",
-      "cited_by_count": 90,
+      "cited_by_count": 91,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:L24QuVWYgZ0C",
       "authors": [
@@ -17155,7 +17437,7 @@
       "title": "Relaxed Equivariance via Multitask Learning",
       "year": 2025,
       "venue": "Proceedings of the Fourth Learning on Graphs Conference (LOG), 2025",
-      "cited_by_count": 23,
+      "cited_by_count": 24,
       "doi": null,
       "citation_id": "9LajlSsAAAAJ:3s1wT3WcHBgC",
       "authors": [
@@ -17331,7 +17613,7 @@
       "title": "Demystifying the roles of llm layers in retrieval, knowledge, and reasoning",
       "year": 2025,
       "venue": "ICASSP 2026, arXiv preprint arXiv:2510.02091, 2025",
-      "cited_by_count": 29,
+      "cited_by_count": 30,
       "doi": "https://doi.org/10.1109/icassp55912.2026.11462157",
       "citation_id": "73IbXtsAAAAJ:ye4kPcJQO24C",
       "authors": [
@@ -17387,7 +17669,7 @@
       "title": "FS-GNN: improving fairness in graph neural networks via joint sparsification",
       "year": 2025,
       "venue": "Neurocomputing 648, 130641, 2025",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "doi": null,
       "citation_id": "73IbXtsAAAAJ:WA5NYHcadZ8C",
       "authors": [
@@ -17411,7 +17693,7 @@
       "title": "The Curse of Depth in Large Language Models",
       "year": 2025,
       "venue": "NeurIPS 2025; arXiv:2502.05795, 2025",
-      "cited_by_count": 79,
+      "cited_by_count": 80,
       "doi": "https://doi.org/10.52202/085713-5446",
       "citation_id": "73IbXtsAAAAJ:B3FOqHPlNUQC",
       "authors": [
@@ -17474,7 +17756,7 @@
       "title": "GPAS: Accelerating Convergence of LLM Pretraining via Gradient-Preserving Activation Scaling",
       "year": 2025,
       "venue": "NeurIPS 2025; arXiv:2506.22049, 2025",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.52202/085713-0450",
       "citation_id": "73IbXtsAAAAJ:JoZmwDi-zQgC",
       "authors": [
@@ -17685,7 +17967,7 @@
       "title": "Europe and the geopolitics of AGI",
       "year": 2025,
       "venue": "",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "doi": null,
       "citation_id": "ZNtuJYoAAAAJ:NhqRSupF_l8C",
       "authors": [
@@ -17867,7 +18149,7 @@
       "title": "International AI safety report 2025: first key update: capabilities and risk implications",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2510.13653, 2025",
-      "cited_by_count": 306,
+      "cited_by_count": 312,
       "doi": "https://doi.org/10.48550/arxiv.2510.13653",
       "citation_id": "ZNtuJYoAAAAJ:_xSYboBqXhAC",
       "authors": [
@@ -17982,7 +18264,7 @@
       "title": "Reparameterized llm training via orthogonal equivalence transformation",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 140775-140821, 2026",
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:e5wmG9Sq2KIC",
       "authors": [
@@ -18033,7 +18315,7 @@
       "title": "GWTC-4.0: An introduction to version 4.0 of the gravitational-wave transient catalog",
       "year": 2025,
       "venue": "The Astrophysical Journal Letters 995 (1), L18, 2025",
-      "cited_by_count": 173,
+      "cited_by_count": 185,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:r0BpntZqJG4C",
       "authors": [
@@ -18073,7 +18355,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "http://arxiv.org/pdf/2511.16863",
+      "oa_url": "https://arxiv.org/pdf/2511.16863",
       "author_count": 1768,
       "institutions": []
     },
@@ -18128,7 +18410,7 @@
       "title": "Evidence for eccentricity in the population of binary black holes observed by LIGO-Virgo-KAGRA",
       "year": 2025,
       "venue": "Physical Review D 112 (10), 104045, 2025",
-      "cited_by_count": 135,
+      "cited_by_count": 136,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:aqlVkmm33-oC",
       "authors": [
@@ -18154,7 +18436,7 @@
       "title": "GW241011 and GW241110: Exploring binary formation and fundamental physics with asymmetric, high-spin black hole coalescences",
       "year": 2025,
       "venue": "The Astrophysical Journal Letters 993 (1), L21, 2025",
-      "cited_by_count": 112,
+      "cited_by_count": 116,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:RGFaLdJalmkC",
       "authors": [
@@ -18177,7 +18459,7 @@
       "title": "GW231123: A Binary Black Hole Merger with Total Mass 190\u2013265 M\u2299",
       "year": 2025,
       "venue": "The Astrophysical Journal Letters 993 (1), L25, 2025",
-      "cited_by_count": 274,
+      "cited_by_count": 283,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:M3NEmzRMIkIC",
       "authors": [
@@ -21302,7 +21584,7 @@
       "title": "GW250114: Testing Hawking\u2019s area law and the Kerr nature of black holes",
       "year": 2025,
       "venue": "Physical review letters 135 (11), 111403, 2025",
-      "cited_by_count": 349,
+      "cited_by_count": 356,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:JV2RwH3_ST0C",
       "authors": [
@@ -21325,7 +21607,7 @@
       "title": "Directed searches for gravitational waves from ultralight vector boson clouds around merger remnant and galactic black holes during the first part of the fourth LIGO-Virgo \u2026",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2509.07352, 2025",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "doi": "https://doi.org/10.1103/mjfs-m6t7",
       "citation_id": "VRBv6mEAAAAJ:BqipwSGYUEgC",
       "authors": [
@@ -23008,7 +23290,7 @@
       "title": "GWTC-4.0: constraints on the cosmic expansion rate and modified gravitational-wave propagation",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2509.04348, 2025",
-      "cited_by_count": 70,
+      "cited_by_count": 69,
       "doi": "https://doi.org/10.3847/2041-8213/ae69dd",
       "citation_id": "VRBv6mEAAAAJ:ns9cj8rnVeAC",
       "authors": [
@@ -23283,7 +23565,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://doi.org/10.3847/2041-8213/ae69dd",
+      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae69dd/pdf",
       "author_count": 1770,
       "institutions": [
         {
@@ -24583,7 +24865,7 @@
       "title": "Upper Limits on the Isotropic Gravitational-Wave Background from the first part of LIGO, Virgo, and KAGRA's fourth Observing Run",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2508.20721, 2025",
-      "cited_by_count": 45,
+      "cited_by_count": 46,
       "doi": "https://doi.org/10.1103/wq57-sjt2",
       "citation_id": "VRBv6mEAAAAJ:k_IJM867U9cC",
       "authors": [
@@ -26134,7 +26416,7 @@
       "title": "GWTC-4.0: Updating the gravitational-wave transient catalog with observations from the first part of the fourth LIGO-Virgo-KAGRA observing run",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2508.18082, 2025",
-      "cited_by_count": 456,
+      "cited_by_count": 439,
       "doi": "https://doi.org/10.48550/arxiv.2508.18082",
       "citation_id": "VRBv6mEAAAAJ:maZDTaKrznsC",
       "authors": [
@@ -26160,7 +26442,7 @@
       "title": "GWTC-4.0: Population properties of merging compact binaries",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2508.18083, 2025",
-      "cited_by_count": 137,
+      "cited_by_count": 140,
       "doi": "https://doi.org/10.3847/2041-8213/ae771e",
       "citation_id": "VRBv6mEAAAAJ:TFP_iSt0sucC",
       "authors": [
@@ -27851,7 +28133,7 @@
       "title": "Search for continuous gravitational waves from known pulsars in the first part of the fourth LIGO-Virgo-KAGRA observing run",
       "year": 2025,
       "venue": "The Astrophysical Journal 983 (2), 99, 2025",
-      "cited_by_count": 76,
+      "cited_by_count": 77,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:hC7cP41nSMkC",
       "authors": [
@@ -27898,7 +28180,7 @@
       "title": "Real-time inference for binary neutron star mergers using machine learning",
       "year": 2025,
       "venue": "Nature 639 (8053), 49-53, 2025",
-      "cited_by_count": 127,
+      "cited_by_count": 130,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:HDshCWvjkbEC",
       "authors": [
@@ -27995,7 +28277,7 @@
       "title": "Direct Alignment with Heterogeneous Preferences",
       "year": 2025,
       "venue": "NeurIPS, 2025, 2025",
-      "cited_by_count": 33,
+      "cited_by_count": 37,
       "doi": null,
       "citation_id": "sDHHglIAAAAJ:EYYDruWGBe4C",
       "authors": [
@@ -28055,55 +28337,11 @@
       "oa_url": null
     },
     {
-      "id": "scholar-sDHHglIAAAAJ:-FonjvnnhkoC",
-      "title": "Lawma: The power of specialization for legal tasks",
-      "year": 2025,
-      "venue": "ICLR, 2025, 2025",
-      "cited_by_count": 36,
-      "doi": null,
-      "citation_id": "sDHHglIAAAAJ:-FonjvnnhkoC",
-      "authors": [
-        "R Dominguez-Olmedo",
-        "V Nanda",
-        "R Abebe*",
-        "S Bechtold*",
-        "C Engel*",
-        "..."
-      ],
-      "institution_ids": [],
-      "scientist": "Rediet Abebe",
-      "confirmed_ellis_affiliation": false,
-      "venue_category": "ICLR",
-      "is_oa": false,
-      "oa_url": null
-    },
-    {
-      "id": "scholar-sDHHglIAAAAJ:qxL8FJ1GzNcC",
-      "title": "Difficult lessons on social prediction from Wisconsin public schools",
-      "year": 2025,
-      "venue": "Proceedings of the 2025 ACM Conference on Fairness, Accountability, and \u2026, 2025",
-      "cited_by_count": 83,
-      "doi": null,
-      "citation_id": "sDHHglIAAAAJ:qxL8FJ1GzNcC",
-      "authors": [
-        "JC Perdomo",
-        "T Britton",
-        "M Hardt",
-        "R Abebe"
-      ],
-      "institution_ids": [],
-      "scientist": "Rediet Abebe",
-      "confirmed_ellis_affiliation": false,
-      "venue_category": null,
-      "is_oa": false,
-      "oa_url": null
-    },
-    {
       "id": "scholar-xkuLyHoAAAAJ:dfsIfKJdRG4C",
       "title": "Fixed-point RNNs: Interpolating from diagonal to dense",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 44873-44908, 2026",
-      "cited_by_count": 23,
+      "cited_by_count": 22,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:dfsIfKJdRG4C",
       "authors": [
@@ -28124,7 +28362,7 @@
       "title": "Generalized linear mode connectivity for transformers",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 136197-136225, 2026",
-      "cited_by_count": 25,
+      "cited_by_count": 26,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:M05iB0D1s5AC",
       "authors": [
@@ -28366,7 +28604,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.00181",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/monzio-compagnoni26a/monzio-compagnoni26a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -28409,7 +28647,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.00181",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/monzio-compagnoni26a/monzio-compagnoni26a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -28434,7 +28672,7 @@
       "title": "Adaptive methods through the lens of SDEs: Theoretical insights on the role of noise",
       "year": 2025,
       "venue": "International Conference on Learning Representations 2025, 95500-95557, 2025",
-      "cited_by_count": 41,
+      "cited_by_count": 42,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:blknAaTinKkC",
       "authors": [
@@ -28477,7 +28715,7 @@
       "title": "Generalized interpolating discrete diffusion",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2503.04482, 2025",
-      "cited_by_count": 84,
+      "cited_by_count": 88,
       "doi": "https://doi.org/10.48550/arxiv.2503.04482",
       "citation_id": "xkuLyHoAAAAJ:1sJd4Hv_s6UC",
       "authors": [
@@ -28496,7 +28734,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2503.04482",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/von-rutte25a/von-rutte25a.pdf",
       "author_count": 6,
       "institutions": []
     },
@@ -28540,7 +28778,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2502.09287",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v291/main/assets/francois25a/francois25a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -28628,7 +28866,7 @@
       "title": "Spartan: A sparse transformer world model attending to what matters",
       "year": 2025,
       "venue": "Advances in Neural Information Processing Systems 38, 154089-154114, 2026",
-      "cited_by_count": 11,
+      "cited_by_count": 14,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:XRth-JKzQvcC",
       "authors": [
@@ -28712,7 +28950,7 @@
       "title": "Sparse attention post-training for mechanistic interpretability",
       "year": 2025,
       "venue": "arXiv e-prints, arXiv: 2512.05865, 2025",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": "https://doi.org/10.48550/arxiv.2512.05865",
       "citation_id": "DZ-fHPgAAAAJ:Xr_kXds1DwcC",
       "authors": [
@@ -28838,7 +29076,7 @@
       "title": "Dexterous robotic piano playing at scale",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2511.02504, 2025",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": "https://doi.org/10.48550/arxiv.2511.02504",
       "citation_id": "DZ-fHPgAAAAJ:iTIPypF6y-oC",
       "authors": [
@@ -28896,7 +29134,7 @@
       "title": "Orthogonal finetuning made scalable",
       "year": 2025,
       "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language \u2026, 2025",
-      "cited_by_count": 20,
+      "cited_by_count": 22,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:tENBw-I8_u0C",
       "authors": [
@@ -28917,7 +29155,7 @@
       "title": "Improving large language model safety with contrastive representation learning",
       "year": 2025,
       "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language \u2026, 2025",
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:gGo9PeUW_JsC",
       "authors": [
@@ -28938,7 +29176,7 @@
       "title": "Are Language Models Consequentialist or Deontological Moral Reasoners?",
       "year": 2025,
       "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language \u2026, 2025",
-      "cited_by_count": 28,
+      "cited_by_count": 29,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:9t3yfu3yIAcC",
       "authors": [
@@ -28961,7 +29199,7 @@
       "title": "In silico biological discovery with large perturbation models",
       "year": 2025,
       "venue": "Nature Computational Science 5 (11), 1029-1040, 2025",
-      "cited_by_count": 38,
+      "cited_by_count": 40,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:RmNfB3aBSJEC",
       "authors": [
@@ -28985,7 +29223,7 @@
       "title": "International Al Safety Report: First Key Update Capabilities and Risk Implications",
       "year": 2025,
       "venue": "SuperIntelligence-Robotics-Safety & Alignment 2 (6), 2025",
-      "cited_by_count": 293,
+      "cited_by_count": 299,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:zvRK_E0joC0C",
       "authors": [
@@ -29235,7 +29473,7 @@
       "title": "Can theoretical physics research benefit from language agents?",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2506.06214, 2025",
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "doi": "https://doi.org/10.48550/arxiv.2506.06214",
       "citation_id": "DZ-fHPgAAAAJ:h8Z0oieY4pgC",
       "authors": [
@@ -29256,7 +29494,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.06214",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lu26av/lu26av.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -29299,7 +29537,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2506.04945",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kekic25a/kekic25a.pdf",
       "author_count": 3,
       "institutions": []
     },
@@ -29492,8 +29730,8 @@
       "title": "Is single-view mesh reconstruction ready for robotics?",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2505.17966, 2025",
-      "cited_by_count": 8,
-      "doi": "https://doi.org/10.48550/arxiv.2505.17966",
+      "cited_by_count": 9,
+      "doi": "https://doi.org/10.5244/c.40.158",
       "citation_id": "DZ-fHPgAAAAJ:LXJi0SSOA9oC",
       "authors": [
         "F Nolte",
@@ -29515,7 +29753,7 @@
       "title": "Online learning and unlearning",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2505.08557, 2025",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "doi": "https://doi.org/10.48550/arxiv.2505.08557",
       "citation_id": "DZ-fHPgAAAAJ:GeK8YprAuG8C",
       "authors": [
@@ -29590,7 +29828,7 @@
       "title": "Mathgap: Out-of-distribution evaluation on problems with arbitrarily complex proofs",
       "year": 2025,
       "venue": "International Conference on Learning Representations 2025, 100465-100487, 2025",
-      "cited_by_count": 16,
+      "cited_by_count": 18,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:wrCxuZLGs6cC",
       "authors": [
@@ -29612,7 +29850,7 @@
       "title": "Conformal generative modeling with improved sample efficiency through sequential greedy filtering",
       "year": 2025,
       "venue": "International Conference on Learning Representations 2025, 78414-78443, 2025",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:crj7m7lBAXMC",
       "authors": [
@@ -29680,7 +29918,7 @@
       "title": "Use the 4S (signal-safe speckle subtraction): Explainable machine learning reveals the giant exoplanet AF Lep b in high-contrast imaging data from 2011",
       "year": 2025,
       "venue": "The Astronomical Journal 169 (4), 194, 2025",
-      "cited_by_count": 27,
+      "cited_by_count": 30,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:BgA9TAIr_78C",
       "authors": [
@@ -29703,7 +29941,7 @@
       "title": "Multi-armed bandits and quantum channel oracles",
       "year": 2025,
       "venue": "Quantum 9, 1672, 2025",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:DVyGZPgByDIC",
       "authors": [
@@ -29735,7 +29973,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2503.15355",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/buchholz24a/buchholz24a.pdf",
       "author_count": 2,
       "institutions": []
     },
@@ -29744,7 +29982,7 @@
       "title": "Early warning of complex climate risk with integrated artificial intelligence",
       "year": 2025,
       "venue": "Nature Communications 16 (1), 2564, 2025",
-      "cited_by_count": 248,
+      "cited_by_count": 252,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:ndteoNauYT4C",
       "authors": [
@@ -29819,7 +30057,7 @@
       "title": "Artificial intelligence for modelling infectious disease epidemics",
       "year": 2025,
       "venue": "Nature 638 (8051), 623-635, 2025",
-      "cited_by_count": 292,
+      "cited_by_count": 299,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:nELodgEtCAkC",
       "authors": [
@@ -29884,7 +30122,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2502.04210",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v275/main/assets/wendong25a/wendong25a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -30023,7 +30261,7 @@
       "title": "Causal AI scientist: Facilitating causal data science with large language models",
       "year": 2025,
       "venue": "NeurIPS 2025 AI for Science Workshop, 2025",
-      "cited_by_count": 15,
+      "cited_by_count": 18,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:FYP7VdfJizgC",
       "authors": [
@@ -30142,7 +30380,7 @@
       "title": "Hyperparameter optimization in machine learning",
       "year": 2025,
       "venue": "Foundations and Trends\u00ae in Machine Learning 18 (6), 975-1109, 2025",
-      "cited_by_count": 135,
+      "cited_by_count": 139,
       "doi": null,
       "citation_id": "usl__skAAAAJ:dshw04ExmUIC",
       "authors": [
@@ -30183,10 +30421,10 @@
     },
     {
       "id": "scholar-D0WjJlsAAAAJ:hkOj_22Ku90C",
-      "title": "MixtureVitae: Open Web-Scale Pretraining Dataset With High Quality Instruction and Reasoning Data Built from Permissive-First Text Sources",
+      "title": "Mixturevitae: Open web-scale pretraining dataset with high quality instruction and reasoning data built from permissive-first text sources",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2509.25531, 2025",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "doi": "https://doi.org/10.48550/arxiv.2509.25531",
       "citation_id": "D0WjJlsAAAAJ:hkOj_22Ku90C",
       "authors": [
@@ -30213,7 +30451,7 @@
       "title": "Open-sci-ref-0.01: open and reproducible reference baselines for language model and dataset comparison",
       "year": 2025,
       "venue": "arXiv preprint arXiv:2509.09009, 2025",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "doi": "https://doi.org/10.48550/arxiv.2509.09009",
       "citation_id": "D0WjJlsAAAAJ:PR6Y55bgFSsC",
       "authors": [
@@ -30246,7 +30484,7 @@
       "title": "Challenges and opportunities for statistics in the era of data science",
       "year": 2025,
       "venue": "Universit\u00e4t, 2025",
-      "cited_by_count": 12,
+      "cited_by_count": 13,
       "doi": null,
       "citation_id": "D0WjJlsAAAAJ:SdhP9T11ey4C",
       "authors": [
@@ -30266,7 +30504,7 @@
       "title": "Evaluating language models as risk scores",
       "year": 2024,
       "venue": "NeurIPS 2024, 2024",
-      "cited_by_count": 39,
+      "cited_by_count": 38,
       "doi": "https://doi.org/10.52202/079017-3089",
       "citation_id": "UqtDdZUAAAAJ:YFjsv_pBGBYC",
       "authors": [
@@ -30288,7 +30526,7 @@
       "title": "An engine not a camera: Measuring performative power of online search",
       "year": 2024,
       "venue": "NeurIPS 2024, 2024",
-      "cited_by_count": 18,
+      "cited_by_count": 19,
       "doi": "https://doi.org/10.52202/079017-1891",
       "citation_id": "UqtDdZUAAAAJ:hMod-77fHWUC",
       "authors": [
@@ -30389,7 +30627,7 @@
       "title": "InfoNCE: Identifying the Gap Between Theory and Practice",
       "year": 2024,
       "venue": "AISTATS 2025, 2024",
-      "cited_by_count": 132,
+      "cited_by_count": 133,
       "doi": "https://doi.org/10.48550/arxiv.2407.00143",
       "citation_id": "v-JL-hsAAAAJ:EUQCXRtRnyEC",
       "authors": [
@@ -30409,7 +30647,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2407.00143",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v258/main/assets/rusak25a/rusak25a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -30539,7 +30777,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://proceedings.mlr.press/v236/rajendran24a.html",
+      "oa_url": "https://proceedings.mlr.press/v236/rajendran24a/rajendran24a.pdf",
       "author_count": 4,
       "institutions": [
         {
@@ -30584,7 +30822,7 @@
       "title": "Effective pruning of web-scale datasets based on complexity of concept clusters",
       "year": 2024,
       "venue": "ICLR 2024, 2024",
-      "cited_by_count": 53,
+      "cited_by_count": 54,
       "doi": "https://doi.org/10.48550/arxiv.2401.04578",
       "citation_id": "v-JL-hsAAAAJ:4OULZ7Gr8RgC",
       "authors": [
@@ -30665,7 +30903,7 @@
       "title": "Does CLIP's Generalization Performance Mainly Stem from High Train-Test Similarity?",
       "year": 2024,
       "venue": "ICLR 2024, 2023",
-      "cited_by_count": 58,
+      "cited_by_count": 59,
       "doi": "https://doi.org/10.48550/arxiv.2310.09562",
       "citation_id": "v-JL-hsAAAAJ:u_35RYKgDlwC",
       "authors": [
@@ -30767,7 +31005,7 @@
       "title": "Be like a goldfish, don't memorize! mitigating memorization in generative llms",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 24022-24045, 2024",
-      "cited_by_count": 105,
+      "cited_by_count": 106,
       "doi": "https://doi.org/10.52202/079017-0757",
       "citation_id": "206vNCEAAAAJ:f2IySw72cVMC",
       "authors": [
@@ -30865,7 +31103,7 @@
       "title": "Investigating style similarity in diffusion models",
       "year": 2024,
       "venue": "European Conference on Computer Vision, 143-160, 2024",
-      "cited_by_count": 170,
+      "cited_by_count": 176,
       "doi": "https://doi.org/10.1007/978-3-031-72848-8_9",
       "citation_id": "206vNCEAAAAJ:tS2w5q8j5-wC",
       "authors": [
@@ -30920,7 +31158,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2409.15097",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v262/main/assets/sharma24a/sharma24a.pdf",
       "author_count": 2,
       "institutions": [
         {
@@ -30979,7 +31217,7 @@
       "title": "Ai risk management should incorporate both safety and security",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2405.19524, 2024",
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "doi": "https://doi.org/10.48550/arxiv.2405.19524",
       "citation_id": "206vNCEAAAAJ:pyW8ca7W8N0C",
       "authors": [
@@ -31068,7 +31306,7 @@
       "title": "Transformers Can Do Arithmetic with the Right Embeddings",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems, 2024, 2024",
-      "cited_by_count": 159,
+      "cited_by_count": 160,
       "doi": "https://doi.org/10.52202/079017-3430",
       "citation_id": "206vNCEAAAAJ:D03iK_w7-QYC",
       "authors": [
@@ -31140,7 +31378,7 @@
       "title": "Generating potent poisons and backdoors from scratch with guided diffusion",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2403.16365, 2024",
-      "cited_by_count": 5,
+      "cited_by_count": 6,
       "doi": "https://doi.org/10.48550/arxiv.2403.16365",
       "citation_id": "206vNCEAAAAJ:HoB7MX3m0LUC",
       "authors": [
@@ -31225,7 +31463,7 @@
       "title": "Coercing llms to do and reveal (almost) anything",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2402.14020, 2024",
-      "cited_by_count": 137,
+      "cited_by_count": 138,
       "doi": "https://doi.org/10.48550/arxiv.2402.14020",
       "citation_id": "206vNCEAAAAJ:ldfaerwXgEUC",
       "authors": [
@@ -31270,7 +31508,7 @@
       "title": "Spotting llms with binoculars: Zero-shot detection of machine-generated text",
       "year": 2024,
       "venue": "Forty-first International Conference on Machine Learning, ICML 2024, 2024",
-      "cited_by_count": 555,
+      "cited_by_count": 570,
       "doi": "https://doi.org/10.48550/arxiv.2401.12070",
       "citation_id": "206vNCEAAAAJ:70eg2SAEIzsC",
       "authors": [
@@ -31290,7 +31528,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2401.12070",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hans24a/hans24a.pdf",
       "author_count": 8,
       "institutions": [
         {
@@ -31362,7 +31600,7 @@
       "title": "Neftune: Noisy embeddings improve instruction finetuning",
       "year": 2024,
       "venue": "The Twelfth International Conference on Learning Representations 6 (2024), 2024",
-      "cited_by_count": 232,
+      "cited_by_count": 235,
       "doi": "https://doi.org/10.48550/arxiv.2310.05914",
       "citation_id": "206vNCEAAAAJ:GnPB-g6toBAC",
       "authors": [
@@ -31408,7 +31646,7 @@
       "title": "Universal guidance for diffusion models",
       "year": 2024,
       "venue": "The Twelfth International Conference on Learning Representations, 2024",
-      "cited_by_count": 731,
+      "cited_by_count": 746,
       "doi": "https://doi.org/10.1109/cvprw59228.2023.00091",
       "citation_id": "206vNCEAAAAJ:_Qo2XoVZTnwC",
       "authors": [
@@ -31475,7 +31713,7 @@
       "title": "Drift-resilient tabpfn: In-context learning temporal distribution shifts on tabular data",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 98742-98781, 2024",
-      "cited_by_count": 72,
+      "cited_by_count": 74,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:1tZ8xJnm2c8C",
       "authors": [
@@ -31497,7 +31735,7 @@
       "title": "HW-GPT-bench: hardware-aware architecture benchmark for language models",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 60776-60834, 2024",
-      "cited_by_count": 16,
+      "cited_by_count": 18,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:CYCckWUYoCcC",
       "authors": [
@@ -31521,7 +31759,7 @@
       "title": "Tunetables: Context optimization for scalable prior-data fitted networks",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 83430-83464, 2024",
-      "cited_by_count": 105,
+      "cited_by_count": 106,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:wvYxNZNCP7wC",
       "authors": [
@@ -31544,7 +31782,7 @@
       "title": "The tabular foundation model tabpfn outperforms specialized time series forecasting models based on simple features",
       "year": 2024,
       "venue": "NeurIPS workshop on time series in the age of large models, 2024",
-      "cited_by_count": 152,
+      "cited_by_count": 155,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:T_ojBgVMvoEC",
       "authors": [
@@ -31752,7 +31990,7 @@
       "title": "Mamba4cast: Efficient zero-shot time series forecasting with state space models",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2410.09385, 2024",
-      "cited_by_count": 52,
+      "cited_by_count": 53,
       "doi": "https://doi.org/10.48550/arxiv.2410.09385",
       "citation_id": "YUrxwrkAAAAJ:SAZ1SQo2q1kC",
       "authors": [
@@ -31872,7 +32110,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2410.04520",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v293/main/assets/arango25a/arango25a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -32270,7 +32508,7 @@
       "title": "Position: A call to action for a human-centered AutoML paradigm",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2406.03348, 2024",
-      "cited_by_count": 37,
+      "cited_by_count": 38,
       "doi": "https://doi.org/10.48550/arxiv.2406.03348",
       "citation_id": "YUrxwrkAAAAJ:2v_ZtQDX9iAC",
       "authors": [
@@ -32296,7 +32534,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2406.03348",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/lindauer24a/lindauer24a.pdf",
       "author_count": 9,
       "institutions": [
         {
@@ -32341,7 +32579,7 @@
       "title": "Quick-tune: Quickly learning which pretrained model to finetune and how",
       "year": 2024,
       "venue": "International Conference on Learning Representations 2024, 13013-13032, 2024",
-      "cited_by_count": 41,
+      "cited_by_count": 42,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:Xz60mAmATU4C",
       "authors": [
@@ -32383,7 +32621,7 @@
       "title": "Managing extreme AI risks amid rapid progress",
       "year": 2024,
       "venue": "Science 384 (6698), 842-845, 2024",
-      "cited_by_count": 941,
+      "cited_by_count": 962,
       "doi": null,
       "citation_id": "YUrxwrkAAAAJ:qe6vwMD2xtsC",
       "authors": [
@@ -32423,7 +32661,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2405.03389",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/bergman24a/bergman24a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -32465,7 +32703,7 @@
       "title": "A search using GEO600 for gravitational waves coincident with fast radio bursts from SGR 1935+ 2154",
       "year": 2024,
       "venue": "The Astrophysical Journal 977 (2), 255, 2024",
-      "cited_by_count": 20,
+      "cited_by_count": 19,
       "doi": null,
       "citation_id": "VRBv6mEAAAAJ:hFOr9nPyWt4C",
       "authors": [
@@ -32574,7 +32812,7 @@
       "title": "Understanding the differences in foundation models: Attention, state space models, and recurrent neural networks",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 134534-134566, 2024",
-      "cited_by_count": 65,
+      "cited_by_count": 66,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:_Qo2XoVZTnwC",
       "authors": [
@@ -32596,7 +32834,7 @@
       "title": "Theoretical foundations of deep selective state-space models",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 127226-127272, 2024",
-      "cited_by_count": 144,
+      "cited_by_count": 147,
       "doi": null,
       "citation_id": "xkuLyHoAAAAJ:TQgYirikUcIC",
       "authors": [
@@ -32781,7 +33019,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2402.12508",
+      "oa_url": "https://proceedings.mlr.press/v238/monzio-compagnoni24a/monzio-compagnoni24a.pdf",
       "author_count": 5,
       "institutions": [
         {
@@ -32872,7 +33110,7 @@
       "title": "From causal to concept-based representation learning",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 101250-101296, 2024",
-      "cited_by_count": 50,
+      "cited_by_count": 51,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:VwfM2gf8564C",
       "authors": [
@@ -32941,7 +33179,7 @@
       "title": "Cooperate or collapse: Emergence of sustainable cooperation in a society of llm agents",
       "year": 2024,
       "venue": "Advances in Neural Information Processing Systems 37, 111715-111759, 2024",
-      "cited_by_count": 261,
+      "cited_by_count": 267,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:F3rHZ6KMyv0C",
       "authors": [
@@ -33012,7 +33250,7 @@
       "title": "Generative intervention models for causal perturbation modeling",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2411.14003, 2024",
-      "cited_by_count": 8,
+      "cited_by_count": 9,
       "doi": "https://doi.org/10.48550/arxiv.2411.14003",
       "citation_id": "DZ-fHPgAAAAJ:KTLuBS02tHEC",
       "authors": [
@@ -33027,7 +33265,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": "ICML",
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2411.14003",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/schneider25a/schneider25a.pdf",
       "author_count": 5,
       "institutions": []
     },
@@ -33243,7 +33481,7 @@
       "title": "Rp1m: A large-scale motion dataset for piano playing with bi-manual dexterous robot hands",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2408.11048, 2024",
-      "cited_by_count": 18,
+      "cited_by_count": 19,
       "doi": "https://doi.org/10.48550/arxiv.2408.11048",
       "citation_id": "DZ-fHPgAAAAJ:ebVesCmVcMYC",
       "authors": [
@@ -33266,7 +33504,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2408.11048",
+      "oa_url": "https://proceedings.mlr.press/v270/zhao25d.html",
       "author_count": 8,
       "institutions": [
         {
@@ -33296,7 +33534,7 @@
       "title": "Mo\u00fbsai: Efficient text-to-music diffusion models",
       "year": 2024,
       "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational \u2026, 2024",
-      "cited_by_count": 299,
+      "cited_by_count": 301,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:Mjvec00rDE4C",
       "authors": [
@@ -33317,7 +33555,7 @@
       "title": "Competition of mechanisms: Tracing how language models handle facts and counterfactuals",
       "year": 2024,
       "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational \u2026, 2024",
-      "cited_by_count": 79,
+      "cited_by_count": 81,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:h4G4d0_olBQC",
       "authors": [
@@ -33379,7 +33617,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2407.00529",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zheng24k/zheng24k.pdf",
       "author_count": 5,
       "institutions": []
     },
@@ -33410,7 +33648,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2406.19049",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v258/main/assets/sanyal25a/sanyal25a.pdf",
       "author_count": 6,
       "institutions": [
         {
@@ -33492,7 +33730,7 @@
       "title": "Verbalized machine learning: Revisiting machine learning with language models",
       "year": 2024,
       "venue": "ICML 2024 Workshop on In-Context Learning, 2024",
-      "cited_by_count": 39,
+      "cited_by_count": 41,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:8CxxIT2TbpUC",
       "authors": [
@@ -33550,7 +33788,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2406.00388",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v244/main/assets/buchholz24a/buchholz24a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -33570,7 +33808,7 @@
       "title": "Analyzing the role of semantic representations in the era of large language models",
       "year": 2024,
       "venue": "Proceedings of the 2024 Conference of the North American Chapter of the \u2026, 2024",
-      "cited_by_count": 33,
+      "cited_by_count": 34,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:n1YQmkHDcs0C",
       "authors": [
@@ -33656,7 +33894,7 @@
       "title": "Identifying policy gradient subspaces",
       "year": 2024,
       "venue": "International Conference on Learning Representations 2024, 4446-4467, 2024",
-      "cited_by_count": 7,
+      "cited_by_count": 8,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:6YfGpzgWFesC",
       "authors": [
@@ -33680,7 +33918,7 @@
       "title": "Parameter-efficient orthogonal finetuning via butterfly factorization",
       "year": 2024,
       "venue": "International Conference on Learning Representations 2024, 38317-38350, 2024",
-      "cited_by_count": 175,
+      "cited_by_count": 179,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:1gSrWeNtq_cC",
       "authors": [
@@ -33751,7 +33989,7 @@
       "title": "Can large language models infer causation from correlation?",
       "year": 2024,
       "venue": "International Conference on Learning Representations 2024, 28663-28679, 2024",
-      "cited_by_count": 329,
+      "cited_by_count": 334,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:oM9rj33-3hoC",
       "authors": [
@@ -33775,7 +34013,7 @@
       "title": "Delphic offline reinforcement learning under nonidentifiable hidden confounding",
       "year": 2024,
       "venue": "International Conference on Learning Representations 2024, 2768-2796, 2024",
-      "cited_by_count": 25,
+      "cited_by_count": 27,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:1NEBFUVDtJoC",
       "authors": [
@@ -33875,7 +34113,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2405.11633",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kremer24a/kremer24a.pdf",
       "author_count": 2,
       "institutions": [
         {
@@ -33895,7 +34133,7 @@
       "title": "Open x-embodiment: Robotic learning datasets and rt-x models: Open x-embodiment collaboration 0",
       "year": 2024,
       "venue": "2024 IEEE International Conference on Robotics and Automation (ICRA), 6892-6903, 2024",
-      "cited_by_count": 2765,
+      "cited_by_count": 2664,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:8ETf1LOvnQIC",
       "authors": [
@@ -33971,7 +34209,7 @@
       "title": "Language models can reduce asymmetry in information markets",
       "year": 2024,
       "venue": "arXiv preprint arXiv:2403.14443, 2024",
-      "cited_by_count": 26,
+      "cited_by_count": 27,
       "doi": "https://doi.org/10.48550/arxiv.2403.14443",
       "citation_id": "DZ-fHPgAAAAJ:HnLqbUOjpDMC",
       "authors": [
@@ -34013,7 +34251,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2403.13041",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24m/hu24m.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -34183,7 +34421,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2401.18070",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/opedal24a/opedal24a.pdf",
       "author_count": 8,
       "institutions": [
         {
@@ -34261,7 +34499,7 @@
       "title": "Unsupervised causal abstraction",
       "year": 2024,
       "venue": "NeurIPS 2024 Causal Representation Learning Workshop, 2024",
-      "cited_by_count": 3,
+      "cited_by_count": 4,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:F_SdxM1UnWgC",
       "authors": [
@@ -34655,7 +34893,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2312.01538",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/ding24d/ding24d.pdf",
       "author_count": 4,
       "institutions": []
     },
@@ -34751,7 +34989,7 @@
       "title": "Controlling text-to-image diffusion by orthogonal finetuning",
       "year": 2023,
       "venue": "Advances in neural information processing systems 36, 79320-79362, 2023",
-      "cited_by_count": 318,
+      "cited_by_count": 323,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:MIRdOSOK3M0C",
       "authors": [
@@ -34800,7 +35038,7 @@
       "title": "Flow matching for scalable simulation-based inference",
       "year": 2023,
       "venue": "Advances in Neural Information Processing Systems 36, 16837-16864, 2023",
-      "cited_by_count": 193,
+      "cited_by_count": 198,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:87bMZUJgXBAC",
       "authors": [
@@ -34845,7 +35083,7 @@
       "title": "Learning linear causal representations from interventions under general nonlinear mixing",
       "year": 2023,
       "venue": "Advances in Neural Information Processing Systems 36, 45419-45462, 2023",
-      "cited_by_count": 146,
+      "cited_by_count": 149,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:YCcYkCo-LYMC",
       "authors": [
@@ -34868,7 +35106,7 @@
       "title": "Nonparametric identifiability of causal representations from unknown interventions",
       "year": 2023,
       "venue": "Advances in Neural Information Processing Systems 36, 48603-48638, 2023",
-      "cited_by_count": 167,
+      "cited_by_count": 170,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:AA0X8fE1wMwC",
       "authors": [
@@ -34936,7 +35174,7 @@
       "title": "Cladder: Assessing causal reasoning in language models",
       "year": 2023,
       "venue": "Advances in Neural Information Processing Systems 36, 31038-31065, 2023",
-      "cited_by_count": 427,
+      "cited_by_count": 439,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:vtsb3mgoJX0C",
       "authors": [
@@ -34985,7 +35223,7 @@
       "title": "From statistical to causal learning",
       "year": 2023,
       "venue": "International Congress of Mathematicians, 5540-5593, 2023",
-      "cited_by_count": 96,
+      "cited_by_count": 97,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:WCWDm03BpewC",
       "authors": [
@@ -35064,7 +35302,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2311.18639",
+      "oa_url": "https://raw.githubusercontent.com/mlresearch/v244/main/assets/kekic24a/kekic24a.pdf",
       "author_count": 3,
       "institutions": [
         {
@@ -35145,7 +35383,7 @@
       "title": "Open x-embodiment: Robotic learning datasets and rt-x models",
       "year": 2023,
       "venue": "Towards Generalist Robots: Learning Paradigms for Scalable Skill Acquisition \u2026, 2023",
-      "cited_by_count": 185,
+      "cited_by_count": 190,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:zeEGDHUrsqcC",
       "authors": [
@@ -35171,7 +35409,7 @@
       "title": "Deep backtracking counterfactuals for causally compliant explanations",
       "year": 2023,
       "venue": "arXiv preprint arXiv:2310.07665, 2023",
-      "cited_by_count": 13,
+      "cited_by_count": 15,
       "doi": "https://doi.org/10.3929/ethz-b-000711082",
       "citation_id": "DZ-fHPgAAAAJ:k7q84DbdwMkC",
       "authors": [
@@ -35241,7 +35479,7 @@
       "title": "Borges and AI",
       "year": 2023,
       "venue": "arXiv preprint arXiv:2310.01425, 2023",
-      "cited_by_count": 17,
+      "cited_by_count": 19,
       "doi": "https://doi.org/10.48550/arxiv.2310.01425",
       "citation_id": "DZ-fHPgAAAAJ:AI-5X4gT9lUC",
       "authors": [
@@ -35452,7 +35690,7 @@
       "title": "Benchmarking offline reinforcement learning on real-robot hardware",
       "year": 2023,
       "venue": "arXiv preprint arXiv:2307.15690, 2023",
-      "cited_by_count": 57,
+      "cited_by_count": 58,
       "doi": "https://doi.org/10.48550/arxiv.2307.15690",
       "citation_id": "DZ-fHPgAAAAJ:yFYWucPuYHUC",
       "authors": [
@@ -35472,7 +35710,7 @@
       "confirmed_ellis_affiliation": false,
       "venue_category": null,
       "is_oa": true,
-      "oa_url": "https://arxiv.org/pdf/2307.15690",
+      "oa_url": "https://openreview.net/forum?id=3k5CUGDLNdd",
       "author_count": 8,
       "institutions": [
         {
@@ -35562,7 +35800,7 @@
       "title": "Provably learning object-centric representations",
       "year": 2023,
       "venue": "International Conference on Machine Learning, 3038-3062, 2023",
-      "cited_by_count": 83,
+      "cited_by_count": 84,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:YQdBheiQDd0C",
       "authors": [
@@ -35629,7 +35867,7 @@
       "title": "Homomorphism Autoencoder--Learning Group Structured Representations from Observed Transitions",
       "year": 2023,
       "venue": "International Conference on Machine Learning, 16190-16215, 2023",
-      "cited_by_count": 40,
+      "cited_by_count": 41,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:4Xn8SalqYmMC",
       "authors": [
@@ -35718,7 +35956,7 @@
       "title": "Membership inference attacks against language models via neighbourhood comparison",
       "year": 2023,
       "venue": "Findings of the Association for Computational Linguistics: ACL 2023, 11330-11343, 2023",
-      "cited_by_count": 460,
+      "cited_by_count": 465,
       "doi": null,
       "citation_id": "DZ-fHPgAAAAJ:rxY-6i_7_qkC",
       "authors": [
@@ -35770,18 +36008,18 @@
     "Shiwei Liu": 35,
     "Maksym Andriushchenko": 32,
     "Maximilian Dax": 65,
-    "Rediet Abebe": 9,
-    "Antonio Orvieto": 62,
-    "Bernhard Sch\u00f6lkopf": 249,
-    "Aaron Klein": 13,
+    "Rediet Abebe": 8,
+    "Antonio Orvieto": 65,
+    "Bernhard Sch\u00f6lkopf": 253,
+    "Aaron Klein": 14,
     "David Salinas": 18,
-    "Kashyap Chitta": 5
+    "Kashyap Chitta": 4
   },
   "publications_per_year": {
     "2023": 52,
     "2024": 147,
-    "2025": 221,
-    "2026": 370
+    "2025": 219,
+    "2026": 378
   },
   "top_venues_by_year": {
     "2023": {
@@ -35798,20 +36036,20 @@
     "2025": {
       "NeurIPS": 24,
       "ICML": 14,
-      "ICLR": 20,
+      "ICLR": 19,
       "Nature": 5
     },
     "2026": {
-      "NeurIPS": 37,
-      "ICML": 18,
+      "NeurIPS": 38,
+      "ICML": 19,
       "Nature": 2,
       "ICLR": 22
     }
   },
   "ellis_member_collaborations": {
     "Unit Zurich": 48,
-    "Unit T\u00fcbingen": 35,
-    "Unit Lausanne": 19,
+    "Unit T\u00fcbingen": 34,
+    "Unit Lausanne": 21,
     "Unit Oxford": 14,
     "Unit Cambridge": 9,
     "Unit Saarbr\u00fccken": 8,
@@ -35984,18 +36222,11 @@
         "doi": "https://doi.org/10.48550/arxiv.2507.02856"
       },
       {
-        "title": "Difficult lessons on social prediction from Wisconsin public schools",
-        "year": 2025,
-        "scientist": "Rediet Abebe",
-        "co_author": "M Hardt (matched: moritz hardt)",
-        "doi": null
-      },
-      {
         "title": "Is single-view mesh reconstruction ready for robotics?",
         "year": 2025,
         "scientist": "Bernhard Sch\u00f6lkopf",
         "co_author": "A Geiger (matched: andreas geiger)",
-        "doi": "https://doi.org/10.48550/arxiv.2505.17966"
+        "doi": "https://doi.org/10.5244/c.40.158"
       },
       {
         "title": "Conformal generative modeling with improved sample efficiency through sequential greedy filtering",
@@ -36267,7 +36498,7 @@
         "year": 2025,
         "scientist": "Bernhard Sch\u00f6lkopf",
         "co_author": "I Posner (matched: ingmar posner)",
-        "doi": "https://doi.org/10.48550/arxiv.2505.17966"
+        "doi": "https://doi.org/10.5244/c.40.158"
       },
       {
         "title": "Theoretical foundations of deep selective state-space models",
@@ -36307,7 +36538,7 @@
     ],
     "Unit NRW": [
       {
-        "title": "LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimodal Pre-training",
+        "title": "LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training",
         "year": 2026,
         "scientist": "Wieland Brendel, Bernhard Sch\u00f6lkopf",
         "co_author": "M Cherti (matched: mehdi cherti)",
@@ -36729,6 +36960,20 @@
         "scientist": "Rediet Abebe, Antonio Orvieto",
         "co_author": "V Cevher (matched: volkan cevher)",
         "doi": "https://doi.org/10.48550/arxiv.2605.19141"
+      },
+      {
+        "title": "How Multi-Timescale Memory Cools Optimization: Theory and Evidence from AdEMAMix",
+        "year": 2026,
+        "scientist": "Antonio Orvieto",
+        "co_author": "A Koloskova (matched: anastasiia koloskova)",
+        "doi": "https://doi.org/10.48550/arxiv.2611.29588"
+      },
+      {
+        "title": "From Learning Rates to Rotational Schedules: Finite-Horizon Theory on the Sphere",
+        "year": 2026,
+        "scientist": "Antonio Orvieto",
+        "co_author": "A Koloskova (matched: anastasiia koloskova)",
+        "doi": "https://doi.org/10.48550/arxiv.2611.29579"
       },
       {
         "title": "Loopholing All the Way: Language Modeling with pure Self-Conditioning",
@@ -38699,7 +38944,7 @@
   "h_index_distribution": [
     16,
     21,
-    23,
+    24,
     24,
     26,
     27,
@@ -38709,7 +38954,7 @@
     34,
     36,
     45,
-    45,
+    46,
     49,
     111,
     205
@@ -38722,135 +38967,135 @@
       },
       {
         "year": 2024,
-        "citations": 433
+        "citations": 434
       },
       {
         "year": 2025,
+        "citations": 512
+      },
+      {
+        "year": 2026,
+        "citations": 1070
+      }
+    ],
+    [
+      {
+        "year": 2025,
+        "citations": 1332
+      },
+      {
+        "year": 2026,
+        "citations": 4637
+      }
+    ],
+    [
+      {
+        "year": 2026,
+        "citations": 2968
+      }
+    ],
+    [
+      {
+        "year": 2023,
+        "citations": 3692
+      },
+      {
+        "year": 2024,
+        "citations": 3678
+      },
+      {
+        "year": 2025,
+        "citations": 3953
+      },
+      {
+        "year": 2026,
+        "citations": 5785
+      }
+    ],
+    [
+      {
+        "year": 2023,
+        "citations": 1626
+      },
+      {
+        "year": 2024,
+        "citations": 3467
+      },
+      {
+        "year": 2025,
+        "citations": 4796
+      },
+      {
+        "year": 2026,
+        "citations": 6609
+      }
+    ],
+    [
+      {
+        "year": 2024,
+        "citations": 23665
+      },
+      {
+        "year": 2025,
+        "citations": 29910
+      },
+      {
+        "year": 2026,
+        "citations": 40941
+      }
+    ],
+    [
+      {
+        "year": 2025,
+        "citations": 571
+      },
+      {
+        "year": 2026,
+        "citations": 736
+      }
+    ],
+    [
+      {
+        "year": 2025,
+        "citations": 1539
+      },
+      {
+        "year": 2026,
+        "citations": 1960
+      }
+    ],
+    [
+      {
+        "year": 2025,
+        "citations": 2824
+      },
+      {
+        "year": 2026,
+        "citations": 5089
+      }
+    ],
+    [
+      {
+        "year": 2024,
         "citations": 513
       },
       {
+        "year": 2025,
+        "citations": 1105
+      },
+      {
         "year": 2026,
-        "citations": 1019
+        "citations": 3459
       }
     ],
     [
       {
         "year": 2025,
-        "citations": 1325
+        "citations": 881
       },
       {
         "year": 2026,
-        "citations": 4456
-      }
-    ],
-    [
-      {
-        "year": 2026,
-        "citations": 2850
-      }
-    ],
-    [
-      {
-        "year": 2023,
-        "citations": 3687
-      },
-      {
-        "year": 2024,
-        "citations": 3674
-      },
-      {
-        "year": 2025,
-        "citations": 3939
-      },
-      {
-        "year": 2026,
-        "citations": 5504
-      }
-    ],
-    [
-      {
-        "year": 2023,
-        "citations": 1627
-      },
-      {
-        "year": 2024,
-        "citations": 3465
-      },
-      {
-        "year": 2025,
-        "citations": 4803
-      },
-      {
-        "year": 2026,
-        "citations": 6346
-      }
-    ],
-    [
-      {
-        "year": 2024,
-        "citations": 23668
-      },
-      {
-        "year": 2025,
-        "citations": 29909
-      },
-      {
-        "year": 2026,
-        "citations": 39609
-      }
-    ],
-    [
-      {
-        "year": 2025,
-        "citations": 569
-      },
-      {
-        "year": 2026,
-        "citations": 718
-      }
-    ],
-    [
-      {
-        "year": 2025,
-        "citations": 1538
-      },
-      {
-        "year": 2026,
-        "citations": 1886
-      }
-    ],
-    [
-      {
-        "year": 2025,
-        "citations": 2818
-      },
-      {
-        "year": 2026,
-        "citations": 4934
-      }
-    ],
-    [
-      {
-        "year": 2024,
-        "citations": 511
-      },
-      {
-        "year": 2025,
-        "citations": 1106
-      },
-      {
-        "year": 2026,
-        "citations": 3389
-      }
-    ],
-    [
-      {
-        "year": 2025,
-        "citations": 882
-      },
-      {
-        "year": 2026,
-        "citations": 956
+        "citations": 991
       }
     ],
     [
@@ -38860,7 +39105,7 @@
       },
       {
         "year": 2024,
-        "citations": 555
+        "citations": 557
       },
       {
         "year": 2025,
@@ -38868,51 +39113,51 @@
       },
       {
         "year": 2026,
-        "citations": 1308
+        "citations": 1344
       }
     ],
     [
       {
         "year": 2023,
-        "citations": 22000
+        "citations": 22009
       },
       {
         "year": 2024,
-        "citations": 23953
+        "citations": 23958
       },
       {
         "year": 2025,
-        "citations": 26947
+        "citations": 26926
       },
       {
         "year": 2026,
-        "citations": 31480
+        "citations": 32424
       }
     ],
     [
       {
         "year": 2025,
-        "citations": 1669
+        "citations": 1673
       },
       {
         "year": 2026,
-        "citations": 1746
+        "citations": 1801
       }
     ],
     [
       {
         "year": 2025,
-        "citations": 2086
+        "citations": 2083
       },
       {
         "year": 2026,
-        "citations": 2814
+        "citations": 2935
       }
     ],
     [
       {
         "year": 2026,
-        "citations": 4651
+        "citations": 4889
       }
     ]
   ],
@@ -38927,9 +39172,9 @@
     "2026": "Year in progress \u2014 not yet financially complete"
   },
   "venue_counts": {
-    "ICML": 43,
-    "NeurIPS": 97,
-    "ICLR": 57
+    "ICML": 44,
+    "NeurIPS": 98,
+    "ICLR": 56
   },
   "broader_venue_counts": {
     "ACL": 16,
@@ -38948,5 +39193,5 @@
     "AISTATS": 1,
     "UAI": 1
   },
-  "top_tier_total_count": 248
+  "top_tier_total_count": 249
 }
